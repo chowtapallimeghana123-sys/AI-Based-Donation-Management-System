@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 9
+names: ['Apple', 'Banana', 'Bottle', 'Cup', 'Fork', 'Glass', 'Knife', 'Plate', 'Spoon']
+
+roboflow:
+  workspace: tfm-ysyot
+  project: kitchen-objects-hyrms
+  version: 25
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/tfm-ysyot/kitchen-objects-hyrms/dataset/25

@@ -1,0 +1,902 @@
+{
+  "appName": "డొనేట్ AI",
+
+  "home": "హోమ్",
+  "about": "గురించి",
+  "features": "ప్రత్యేకతలు",
+  "contact": "సంప్రదించండి",
+
+  "login": "లాగిన్",
+  "register": "రిజిస్టర్",
+  "logout": "లాగ్ అవుట్",
+
+  "donor": "దాత",
+  "ngo": "స్వచ్ఛంద సంస్థ",
+  "deliveryAgent": "డెలివరీ ఏజెంట్",
+  "admin": "అడ్మిన్",
+
+  "dashboard": "డ్యాష్‌బోర్డ్",
+  "profile": "ప్రొఫైల్",
+  "settings": "సెట్టింగ్స్",
+
+  "welcome": "స్వాగతం",
+  "welcomeMessage": "AI ఆధారిత విరాళాల నిర్వహణ వ్యవస్థకు స్వాగతం",
+
+  "heroTitle": "AI తో విరాళాలను సులభంగా మరియు సమర్థవంతంగా నిర్వహించండి",
+
+  "heroDescription": "విరాళాలను గుర్తించడం, సరైన సంస్థలకు సరిపోల్చడం మరియు పంపిణీ చేయడం కోసం కృత్రిమ మేధస్సును ఉపయోగించండి",
+
+  "getStarted": "ప్రారంభించండి",
+  "learnMore": "మరింత తెలుసుకోండి",
+
+  "howItWorks": "ఇది ఎలా పనిచేస్తుంది",
+
+  "step1": "విరాళాన్ని స్కాన్ చేయండి",
+  "step1Description": "AI కెమెరా ద్వారా వస్తువులను గుర్తిస్తుంది",
+
+  "step2": "సరైన సంస్థను కనుగొనండి",
+  "step2Description": "AI అవసరాల ఆధారంగా సరైన NGO ను సరిపోల్చుతుంది",
+
+  "step3": "పికప్ మరియు పంపిణీ",
+  "step3Description": "డెలివరీ ఏజెంట్లు విరాళాలను సురక్షితంగా అందిస్తారు",
+
+
+  "aboutTitle": "మా గురించి",
+
+  "aboutDescription": "డొనేట్ AI అనేది AI సాంకేతికతను ఉపయోగించి దాతలు, NGOలు మరియు డెలివరీ ఏజెంట్లను కలిపే ఆధునిక విరాళాల నిర్వహణ వేదిక.",
+
+
+  "featuresTitle": "ముఖ్యమైన ప్రత్యేకతలు",
+
+  "aiDetection": "AI వస్తువు గుర్తింపు",
+
+  "aiDetectionDescription": "కెమెరా ద్వారా విరాళ వస్తువులను AI స్వయంచాలకంగా గుర్తిస్తుంది",
+
+
+  "smartMatching": "స్మార్ట్ మ్యాచింగ్",
+
+  "smartMatchingDescription": "విరాళాలను సరైన NGO అవసరాలతో సరిపోల్చుతుంది",
+
+
+  "pickupScheduling": "పికప్ షెడ్యూలింగ్",
+
+  "pickupSchedulingDescription": "విరాళాల సేకరణ కోసం సులభమైన సమయ నిర్వహణ",
+
+
+  "tracking": "లైవ్ ట్రాకింగ్",
+
+  "trackingDescription": "డెలివరీ ప్రక్రియను నిజ సమయంలో ట్రాక్ చేయండి",
+
+
+  "notifications": "నోటిఫికేషన్లు",
+
+  "notificationsDescription": "ప్రతి దశలో తక్షణ సమాచారం పొందండి",
+
+
+  "secure": "సురక్షితం",
+
+  "secureDescription": "మీ డేటా సురక్షితంగా నిర్వహించబడుతుంది",
+
+
+  "contactTitle": "మమ్మల్ని సంప్రదించండి",
+
+  "contactDescription": "మీ ప్రశ్నలు మరియు సూచనలను మాతో పంచుకోండి",
+
+
+  "name": "పేరు",
+
+  "email": "ఇమెయిల్",
+
+  "phone": "ఫోన్ నంబర్",
+
+  "message": "సందేశం",
+
+
+  "submit": "సమర్పించండి",
+
+  "send": "పంపండి",
+
+
+  "success": "విజయవంతం",
+
+  "error": "లోపం",
+
+  "loading": "లోడ్ అవుతోంది",
+
+
+  "requiredField": "ఈ ఫీల్డ్ అవసరం",
+
+
+  "loginTitle": "మీ ఖాతాలోకి లాగిన్ అవ్వండి",
+
+  "registerTitle": "కొత్త ఖాతాను సృష్టించండి",
+
+
+  "fullName": "పూర్తి పేరు",
+
+  "password": "పాస్‌వర్డ్",
+
+  "confirmPassword": "పాస్‌వర్డ్ నిర్ధారించండి",
+
+
+  "alreadyHaveAccount": "ఇప్పటికే ఖాతా ఉందా?",
+
+  "dontHaveAccount": "ఖాతా లేదా?",
+
+
+  "loginSuccess": "లాగిన్ విజయవంతమైంది",
+
+  "registerSuccess": "రిజిస్ట్రేషన్ విజయవంతమైంది",
+
+
+  "invalidCredentials": "తప్పు ఇమెయిల్ లేదా పాస్‌వర్డ్",
+
+
+  "chooseRole": "మీ పాత్రను ఎంచుకోండి",
+
+
+  "donorRegistration": "దాత నమోదు",
+
+  "ngoRegistration": "NGO నమోదు",
+
+  "agentRegistration": "డెలివరీ ఏజెంట్ నమోదు",
+
+
+  "donorDashboard": "దాత డ్యాష్‌బోర్డ్",
+
+  "ngoDashboard": "NGO డ్యాష్‌బోర్డ్",
+
+  "agentDashboard": "డెలివరీ ఏజెంట్ డ్యాష్‌బోర్డ్",
+
+  "adminDashboard": "అడ్మిన్ డ్యాష్‌బోర్డ్",
+
+
+  "myDonations": "నా విరాళాలు",
+
+  "allDonations": "అన్ని విరాళాలు",
+
+  "createDonation": "విరాళం సృష్టించండి",
+
+
+  "donationDetails": "విరాళ వివరాలు",
+
+  "donationHistory": "విరాళ చరిత్ర",
+
+
+  "itemName": "వస్తువు పేరు",
+
+  "quantity": "పరిమాణం",
+
+  "condition": "స్థితి",
+
+
+  "good": "మంచిది",
+
+  "used": "ఉపయోగించినది",
+
+  "new": "కొత్తది",
+
+
+  "uploadImage": "చిత్రాన్ని అప్‌లోడ్ చేయండి",
+
+  "captureImage": "చిత్రాన్ని తీయండి",
+
+  "scan": "స్కాన్ చేయండి",
+
+
+  "aiScanner": "AI స్కానర్",
+
+  "scanDonation": "విరాళాన్ని స్కాన్ చేయండి",
+
+
+  "detectingObjects": "వస్తువులను గుర్తిస్తోంది...",
+
+  "objectsDetected": "గుర్తించిన వస్తువులు",
+
+
+  "confidence": "నమ్మక స్థాయి",
+
+  "aiConfidence": "AI నమ్మక స్థాయి",
+
+
+  "addToCart": "కార్ట్‌కు జోడించండి",
+
+  "removeFromCart": "కార్ట్ నుండి తొలగించండి",
+
+
+  "donationCart": "విరాళ కార్ట్",
+
+  "emptyCart": "కార్ట్ ఖాళీగా ఉంది",
+
+
+  "donateItems": "వస్తువులను విరాళంగా ఇవ్వండి",
+
+
+  "donationSubmitted": "విరాళం విజయవంతంగా సమర్పించబడింది",
+
+
+  "status": "స్థితి",
+
+  "submitted": "సమర్పించబడింది",
+
+  "matched": "సరిపోల్చబడింది",
+
+  "packagingNotified": "ప్యాకేజింగ్ సమాచారం పంపబడింది",
+
+  "pickupScheduled": "పికప్ షెడ్యూల్ చేయబడింది",
+
+  "collected": "సేకరించబడింది",
+
+  "delivered": "అందించబడింది",
+
+  "acknowledged": "ఆమోదించబడింది"
+  ,
+
+  "schedulePickup": "పికప్ షెడ్యూల్ చేయండి",
+
+  "pickupDate": "పికప్ తేదీ",
+
+  "pickupTime": "పికప్ సమయం",
+
+  "confirmPickup": "పికప్ నిర్ధారించండి",
+
+
+  "matchedNGO": "సరిపోలిన NGO",
+
+  "recommendedNGOs": "సిఫార్సు చేసిన NGOలు",
+
+  "matchScore": "సరిపోలిక స్కోర్",
+
+  "matchReason": "సరిపోలిక కారణం",
+
+
+  "ngoName": "NGO పేరు",
+
+  "ngoAddress": "NGO చిరునామా",
+
+  "ngoDemand": "NGO అవసరాలు",
+
+
+  "addDemand": "అవసరాన్ని జోడించండి",
+
+  "viewDemand": "అవసరాలను చూడండి",
+
+
+  "demandItem": "అవసరమైన వస్తువు",
+
+  "demandQuantity": "అవసరమైన పరిమాణం",
+
+
+  "noDonations": "విరాళాలు అందుబాటులో లేవు",
+
+
+  "acceptDonation": "విరాళాన్ని స్వీకరించండి",
+
+  "rejectDonation": "విరాళాన్ని తిరస్కరించండి",
+
+
+  "accepted": "స్వీకరించబడింది",
+
+  "rejected": "తిరస్కరించబడింది",
+
+
+  "packagingChecklist": "ప్యాకేజింగ్ చెక్‌లిస్ట్",
+
+  "checkPackaging": "ప్యాకేజింగ్ తనిఖీ",
+
+  "packageReady": "ప్యాకేజీ సిద్ధంగా ఉంది",
+
+
+  "delivery": "డెలివరీ",
+
+  "deliveryStatus": "డెలివరీ స్థితి",
+
+
+  "available": "అందుబాటులో ఉంది",
+
+  "unavailable": "అందుబాటులో లేదు",
+
+
+  "agentName": "ఏజెంట్ పేరు",
+
+  "agentPhone": "ఏజెంట్ ఫోన్",
+
+
+  "assignAgent": "ఏజెంట్‌ను కేటాయించండి",
+
+
+  "liveLocation": "లైవ్ లొకేషన్",
+
+  "trackDelivery": "డెలివరీని ట్రాక్ చేయండి",
+
+
+  "locationPermission": "లొకేషన్ అనుమతి అవసరం",
+
+
+  "notificationsTitle": "నోటిఫికేషన్లు",
+
+  "noNotifications": "నోటిఫికేషన్లు లేవు",
+
+
+  "markAsRead": "చదివినట్లు గుర్తించండి",
+
+  "deleteNotification": "నోటిఫికేషన్ తొలగించండి",
+
+
+  "date": "తేదీ",
+
+  "time": "సమయం",
+
+
+  "save": "సేవ్ చేయండి",
+
+  "update": "అప్‌డేట్ చేయండి",
+
+  
+
+  "cancel": "రద్దు చేయండి",
+
+
+  "search": "వెతకండి",
+
+  "filter": "ఫిల్టర్",
+
+  "refresh": "రిఫ్రెష్",
+
+
+  "noData": "డేటా అందుబాటులో లేదు",
+
+
+  "adminPanel": "అడ్మిన్ ప్యానెల్",
+
+  "manageUsers": "వినియోగదారుల నిర్వహణ",
+
+  "manageDonors": "దాతల నిర్వహణ",
+
+  "manageNGOs": "NGOల నిర్వహణ",
+
+  "manageAgents": "డెలివరీ ఏజెంట్ల నిర్వహణ",
+
+
+  "users": "వినియోగదారులు",
+
+  "donors": "దాతలు",
+
+  "ngos": "NGOలు",
+
+  "agents": "ఏజెంట్లు",
+
+
+  "totalUsers": "మొత్తం వినియోగదారులు",
+
+  "totalDonors": "మొత్తం దాతలు",
+
+  "totalNGOs": "మొత్తం NGOలు",
+
+  "totalAgents": "మొత్తం ఏజెంట్లు",
+
+  "totalDonations": "మొత్తం విరాళాలు",
+
+
+  "analytics": "విశ్లేషణలు",
+
+  "reports": "నివేదికలు",
+
+
+  "donationAnalytics": "విరాళ విశ్లేషణలు",
+
+  "userAnalytics": "వినియోగదారు విశ్లేషణలు",
+
+
+  "monthlyDonations": "నెలవారీ విరాళాలు",
+
+  "completedDonations": "పూర్తయిన విరాళాలు",
+
+  "pendingDonations": "పెండింగ్ విరాళాలు",
+
+
+  "export": "ఎగుమతి",
+
+  "exportCSV": "CSV ఎగుమతి చేయండి",
+
+
+  "viewDetails": "వివరాలు చూడండి",
+
+
+  "actions": "చర్యలు",
+
+  "edit": "సవరించండి",
+
+
+  "createdAt": "సృష్టించిన తేదీ",
+
+  "updatedAt": "నవీకరించిన తేదీ",
+
+
+  "account": "ఖాతా",
+
+  "changePassword": "పాస్‌వర్డ్ మార్చండి",
+
+
+  "currentPassword": "ప్రస్తుత పాస్‌వర్డ్",
+
+  "newPassword": "కొత్త పాస్‌వర్డ్",
+
+
+  "saveChanges": "మార్పులను సేవ్ చేయండి",
+
+
+  "passwordChanged": "పాస్‌వర్డ్ విజయవంతంగా మార్చబడింది",
+
+
+  "profileUpdated": "ప్రొఫైల్ విజయవంతంగా నవీకరించబడింది",
+
+
+  "address": "చిరునామా",
+
+  "city": "నగరం",
+
+  "state": "రాష్ట్రం",
+
+  "country": "దేశం",
+
+
+  "latitude": "అక్షాంశం",
+
+  "longitude": "రేఖాంశం",
+
+
+  "selectLanguage": "భాషను ఎంచుకోండి",
+
+
+  "english": "ఇంగ్లీష్",
+
+  "telugu": "తెలుగు",
+
+  "tamil": "తమిళం",
+
+  "kannada": "కన్నడ",
+
+  "hindi": "హిందీ",
+
+
+  "languageChanged": "భాష మార్చబడింది"
+  ,
+
+  "homePage": "హోమ్ పేజీ",
+
+  "whyChooseUs": "మమ్మల్ని ఎందుకు ఎంచుకోవాలి",
+
+  "community": "సమాజం",
+
+  "helpPeople": "ప్రజలకు సహాయం చేయండి",
+
+
+  "foodDonation": "ఆహార విరాళం",
+
+  "clothesDonation": "బట్టల విరాళం",
+
+  "bookDonation": "పుస్తకాల విరాళం",
+
+  "electronicsDonation": "ఎలక్ట్రానిక్ వస్తువుల విరాళం",
+
+
+  "donationTypes": "విరాళ రకాలు",
+
+  "recentDonations": "ఇటీవలి విరాళాలు",
+
+  "recentActivity": "ఇటీవలి కార్యకలాపాలు",
+
+  "viewAll": "అన్నీ చూడండి",
+
+
+  "learn": "నేర్చుకోండి",
+
+  "support": "మద్దతు",
+
+  "helpCenter": "సహాయ కేంద్రం",
+
+  "faq": "తరచుగా అడిగే ప్రశ్నలు",
+
+  "privacyPolicy": "గోప్యతా విధానం",
+
+  "termsConditions": "నిబంధనలు మరియు షరతులు",
+
+
+  "copyright": "© 2026 డొనేట్ AI. అన్ని హక్కులు ప్రత్యేకించబడ్డాయి.",
+
+  "footerDescription": "AI సాంకేతికతతో సమాజానికి సహాయం చేసే స్మార్ట్ విరాళాల వేదిక",
+
+
+  "somethingWentWrong": "ఏదో తప్పు జరిగింది",
+
+  "tryAgain": "మళ్లీ ప్రయత్నించండి",
+
+  "serverError": "సర్వర్ లోపం",
+
+  "networkError": "నెట్‌వర్క్ లోపం",
+
+  "connectionFailed": "కనెక్షన్ విఫలమైంది",
+
+
+  "loadingData": "డేటా లోడ్ అవుతోంది",
+
+  "pleaseWait": "దయచేసి వేచి ఉండండి",
+
+
+  "operationSuccess": "చర్య విజయవంతమైంది",
+
+  "operationFailed": "చర్య విఫలమైంది",
+
+
+  "confirmDelete": "మీరు నిజంగా తొలగించాలనుకుంటున్నారా?",
+
+  "yes": "అవును",
+
+  "no": "కాదు",
+
+  "close": "మూసివేయండి",
+
+  "next": "తదుపరి",
+
+  "previous": "మునుపటి",
+
+  "finish": "ముగించండి",
+
+
+
+  "welcomeBack": "మళ్లీ స్వాగతం",
+
+  "createAccount": "ఖాతాను సృష్టించండి",
+
+  "enterEmail": "మీ ఇమెయిల్ నమోదు చేయండి",
+
+  "enterPassword": "మీ పాస్‌వర్డ్ నమోదు చేయండి",
+
+  "enterName": "మీ పేరు నమోదు చేయండి",
+
+  "enterPhone": "మీ ఫోన్ నంబర్ నమోదు చేయండి",
+
+  "enterAddress": "మీ చిరునామా నమోదు చేయండి",
+
+
+  "emailRequired": "ఇమెయిల్ అవసరం",
+
+  "passwordRequired": "పాస్‌వర్డ్ అవసరం",
+
+  "nameRequired": "పేరు అవసరం",
+
+  "phoneRequired": "ఫోన్ నంబర్ అవసరం",
+
+  "addressRequired": "చిరునామా అవసరం",
+
+
+  "passwordMismatch": "పాస్‌వర్డ్‌లు సరిపోలడం లేదు",
+
+  "passwordLength": "పాస్‌వర్డ్ కనీసం 6 అక్షరాలు ఉండాలి",
+
+
+  "invalidEmail": "చెల్లని ఇమెయిల్ చిరునామా",
+
+  "invalidPhone": "చెల్లని ఫోన్ నంబర్",
+
+
+  "userNotFound": "వినియోగదారు కనుగొనబడలేదు",
+
+  "emailAlreadyExists": "ఈ ఇమెయిల్ ఇప్పటికే ఉపయోగించబడింది",
+
+
+  "registrationFailed": "నమోదు విఫలమైంది",
+
+  "loginFailed": "లాగిన్ విఫలమైంది",
+
+  "logoutSuccess": "లాగ్ అవుట్ విజయవంతమైంది",
+
+
+  "unauthorized": "అనుమతి లేదు",
+
+  "accessDenied": "ప్రవేశం నిరాకరించబడింది",
+
+
+  "uploadSuccess": "చిత్రం విజయవంతంగా అప్‌లోడ్ చేయబడింది",
+
+  "uploadFailed": "చిత్రం అప్‌లోడ్ విఫలమైంది",
+
+  "imageRequired": "దయచేసి చిత్రాన్ని ఎంచుకోండి",
+
+
+  "cameraPermission": "కెమెరా అనుమతి అవసరం",
+
+  "cameraError": "కెమెరా ప్రారంభించడంలో సమస్య ఏర్పడింది",
+
+
+  "noObjectsFound": "వస్తువులు కనుగొనబడలేదు",
+
+  "scanAgain": "మళ్లీ స్కాన్ చేయండి",
+
+
+  "donationCreated": "విరాళం విజయవంతంగా సృష్టించబడింది",
+
+  "donationUpdated": "విరాళం నవీకరించబడింది",
+
+  "donationDeleted": "విరాళం తొలగించబడింది",
+
+
+  "donationRejected": "విరాళం తిరస్కరించబడింది",
+
+  "pickupScheduledSuccess": "పికప్ విజయవంతంగా షెడ్యూల్ చేయబడింది",
+
+  "collectionCompleted": "విరాళ సేకరణ పూర్తయింది",
+
+  "deliveryCompleted": "డెలివరీ పూర్తయింది",
+
+  "acknowledgementReceived": "ఆమోద సమాచారం అందింది",
+
+
+  "ngoRegistered": "NGO నమోదు విజయవంతమైంది",
+
+  "donorRegistered": "దాత నమోదు విజయవంతమైంది",
+
+  "agentRegistered": "డెలివరీ ఏజెంట్ నమోదు విజయవంతమైంది",
+
+
+  "demandAdded": "అవసరం విజయవంతంగా జోడించబడింది",
+
+  "demandUpdated": "అవసరం నవీకరించబడింది",
+
+
+  "noMatchingNGO": "సరిపోలిన NGO కనుగొనబడలేదు",
+
+  "matchingInProgress": "NGO సరిపోలిక జరుగుతోంది",
+
+  "findingBestMatch": "ఉత్తమ సరిపోలికను కనుగొంటోంది",
+
+
+  "distance": "దూరం",
+
+  "km": "కి.మీ",
+
+  "online": "ఆన్‌లైన్",
+
+  "offline": "ఆఫ్‌లైన్",
+
+  "active": "యాక్టివ్",
+
+  "inactive": "నిష్క్రియ",
+
+
+  "statusUpdated": "స్థితి విజయవంతంగా నవీకరించబడింది",
+
+
+
+  "locationShared": "లొకేషన్ విజయవంతంగా షేర్ చేయబడింది",
+
+  "locationUpdateFailed": "లొకేషన్ అప్డేట్ విఫలమైంది",
+
+  "locationDenied": "లొకేషన్ అనుమతి నిరాకరించబడింది",
+
+  "refreshLocation": "లొకేషన్ రిఫ్రెష్ చేయండి",
+
+
+  "loadingDonations": "విరాళాలు లోడ్ అవుతున్నాయి...",
+
+  "ngoSubtitle": "మీ NGO అవసరాలను నిర్వహించండి మరియు విరాళాలను సమర్థవంతంగా స్వీకరించండి",
+
+  "donorSubtitle": "మీ విరాళాలను నిర్వహించండి మరియు అవసరమైన వారికి సహాయం చేయండి",
+
+
+
+  "read": "చదివారు",
+
+  "markRead": "చదివినట్లు గుర్తించండి",
+
+  "delete": "తొలగించండి",
+
+
+  "newDonationAvailable": "కొత్త విరాళం అందుబాటులో ఉంది: {{item}} (పరిమాణం: {{quantity}}). ప్రాధాన్యత: {{priority}}",
+
+  "pickupScheduledMessage": "పికప్ {{pickup_date}} తేదీన {{pickup_time}} గంటలకు షెడ్యూల్ చేయబడింది",
+
+  "packagingNotification": "మీ {{item}} విరాళాన్ని పికప్ కోసం సిద్ధం చేయండి",
+
+  "donationAccepted": "{{item}} విరాళం అంగీకరించబడింది",
+
+  "donationAcceptedNGO": "{{item}} కోసం విరాళ అభ్యర్థన అంగీకరించబడింది",
+
+  "donationCollected": "విరాళం విజయవంతంగా సేకరించబడింది",
+
+  "donationDelivered": "విరాళం విజయవంతంగా అందించబడింది",
+
+  "donationCompleted": "విరాళ ప్రక్రియ విజయవంతంగా పూర్తయింది",
+  "deliveryDashboard": "డెలివరీ డ్యాష్‌బోర్డ్",
+"deliveryAgentLogin": "డెలివరీ ఏజెంట్ లాగిన్",
+"agent": "ఏజెంట్",
+"back": "వెనుకకు",
+"importantFeatures": "ముఖ్యమైన ప్రత్యేకతలు",
+
+
+"aiScannerDesc": "AI ద్వారా విరాళ వస్తువులను స్వయంచాలకంగా గుర్తించి ఖచ్చితమైన జాబితాను రూపొందిస్తుంది.",
+
+
+"smartMatchingDesc": "అవసరాలు మరియు స్థానాన్ని ఆధారంగా అత్యంత అనుకూలమైన NGOతో విరాళాలను సరిపోలుస్తుంది.",
+
+"pickupTracking": "పికప్ ట్రాకింగ్",
+"pickupTrackingDesc": "విరాళాల పికప్ మరియు డెలివరీని ప్రత్యక్షంగా ట్రాక్ చేయండి.",
+
+"ngoNetwork": "NGO నెట్‌వర్క్",
+"ngoNetworkDesc": "అవసరమైన వారికి విరాళాలు చేరేలా విశ్వసనీయ NGOలతో అనుసంధానం చేయండి.",
+
+"howWorks": "ఇది ఎలా పనిచేస్తుంది",
+
+"step1Title": "మీ విరాళాన్ని నమోదు చేయండి",
+"step1Desc": "మీ విరాళం ఫోటోను అప్‌లోడ్ చేయండి లేదా స్కాన్ చేయండి. AI స్వయంచాలకంగా వస్తువులను గుర్తించి విరాళాల జాబితాను సిద్ధం చేస్తుంది.",
+
+"step2Title": "AI మీ విరాళాన్ని సరిపోలుస్తుంది",
+"step2Desc": "మా AI, NGOల ప్రస్తుత అవసరాలు, స్థానం మరియు ప్రాధాన్యత ఆధారంగా మీ విరాళాన్ని తెలివిగా సరిపోలుస్తుంది.",
+
+"step3Title": "పికప్ & డెలివరీ",
+"step3Desc": "ఒక డెలివరీ ఏజెంట్ మీ విరాళాన్ని సేకరించి ఎంపిక చేసిన NGOకు సురక్షితంగా అందజేస్తాడు. మొత్తం ప్రక్రియను మీరు ప్రత్యక్షంగా ట్రాక్ చేయవచ్చు.",
+
+"ctaTitle": "ఈరోజే మార్పును తీసుకురండి",
+"ctaDescription": "AI శక్తితో మీ ఉపయోగకరమైన వస్తువులను విరాళంగా ఇచ్చి అవసరమైన వారికి త్వరగా మరియు సమర్థవంతంగా సహాయం చేయండి.",
+
+"donateNow": "ఇప్పుడే విరాళం ఇవ్వండి",
+
+  "donorPortal": "దాత పోర్టల్",
+  "aiDonationSystem": "AI విరాళాల నిర్వహణ వ్యవస్థ",
+  "aiDonationScanner": "AI విరాళ స్కానర్",
+
+  "noFileChosen": "ఏ ఫైల్ ఎంచుకోబడలేదు",
+  "startCamera": "కెమెరాను ప్రారంభించండి",
+  "detectDonation": "విరాళాన్ని గుర్తించండి",
+
+  "detectionResults": "గుర్తించిన ఫలితాలు",
+  "noItemsDetected": "ఏ వస్తువులు గుర్తించబడలేదు",
+
+  "ourImpact": "మా ప్రభావం",
+
+  "donationItemsProcessed": "ప్రాసెస్ చేసిన విరాళ వస్తువులు",
+
+  "verifiedNGOPartners": "ధృవీకరించబడిన NGO భాగస్వాములు",
+
+  "aiDetectionAccuracy": "AI గుర్తింపు ఖచ్చితత్వం",
+
+  "donationProgress": "విరాళ పురోగతి",
+
+  "trackAgent": "ఏజెంట్‌ను ట్రాక్ చేయండి",
+
+  "liveTracking": "ప్రత్యక్ష ట్రాకింగ్",
+
+  "currentStatus": "ప్రస్తుత స్థితి",
+
+  "donationTrackingEnabled": "విరాళ ట్రాకింగ్ ప్రారంభించబడింది",
+  
+  "unknownItem": "తెలియని వస్తువు",
+  "aiDetectionFailed": "AI గుర్తింపు విఫలమైంది",
+  "capture": "క్యాప్చర్ చేయండి",
+  "stop": "ఆపండి",
+  
+  "detecting": "గుర్తిస్తోంది...",
+  
+  "capturedImage": "క్యాప్చర్ చేసిన చిత్రం",
+  
+  
+  
+  "cannotDonate": "విరాళంగా ఇవ్వలేరు",
+  
+  "personCannotDonate": "వ్యక్తిని విరాళంగా ఇవ్వలేరు",
+
+  "ngoSelectedSuccessfully": "🎉 NGO విజయవంతంగా ఎంపిక చేయబడింది!",
+
+  
+  "cannotDonateItem": "{{item}}ను విరాళంగా ఇవ్వలేరు",
+  
+"pleaseLoginAgain": "దయచేసి మళ్లీ లాగిన్ చేయండి.",
+
+"selectNGOMessage": "దయచేసి ఒక ఎన్జీవోను ఎంచుకోండి.",
+"donationFailed": "విరాళం సమర్పించడం విఫలమైంది.",
+
+"ngoSelectionFailed": "ఎన్జీవో ఎంపిక విఫలమైంది.",
+"saving": "సేవ్ అవుతోంది...",
+
+
+"noInstructionsAvailable": "సూచనలు అందుబాటులో లేవు.",
+"noNGONeedsItem": "ప్రస్తుతం ఏ ఎన్జీవోకూ ఈ వస్తువు అవసరం లేదు.",
+
+"locationUnavailable": "ప్రాంత సమాచారం అందుబాటులో లేదు",
+"selected": "ఎంపిక చేయబడింది",
+"donateToThisNGO": "ఈ ఎన్జీవోకు విరాళం ఇవ్వండి",
+"whyRecommended": "ఎందుకు సిఫార్సు చేయబడింది?",
+
+"fair": "సరాసరి",
+"poor": "చెడ్డది",
+"addDonationDemand": "విరాళ అవసరాన్ని జోడించండి",
+"addNewDemand": "కొత్త అవసరాన్ని జోడించండి",
+
+"priority": "ప్రాధాన్యత",
+"high": "అధిక",
+"medium": "మధ్యస్థ",
+"low": "తక్కువ",
+"expiryDate": "గడువు తేదీ",
+"saveDemand": "అవసరాన్ని సేవ్ చేయండి",
+"yourDemands": "మీ అవసరాలు",
+"currentDemands": "ప్రస్తుత అవసరాలు",
+"item": "వస్తువు",
+"incomingDonations": "వచ్చిన విరాళాలు",
+
+
+"acceptedNGO": "ఎంపికైన ఎన్జీవో",
+
+
+"packaging": "ప్యాకేజింగ్",
+"aiMatch": "AI మ్యాచ్",
+"pickupDetails": "పికప్ వివరాలు",
+
+"donorDetails": "దాత వివరాలు",
+
+"accept": "అంగీకరించు",
+"pickup": "పికప్",
+"collect": "సేకరించు",
+"deliver": "పంపిణీ చేయు",
+"acknowledge": "ధృవీకరించు",
+"choosePortal": "మీ పోర్టల్‌ను ఎంచుకోండి",
+
+
+"donorPortalDesc": "అవసరమైన వారికి వస్తువులను విరాళంగా ఇవ్వండి.",
+
+"ngoPortal": "ఎన్‌జీఓ",
+"ngoPortalDesc": "అవసరాలను నిర్వహించి విరాళాలను స్వీకరించండి.",
+
+
+"deliveryAgentDesc": "విరాళాలను సేకరించి పంపిణీ చేయండి.",
+
+
+"adminPortalDesc": "మొత్తం వ్యవస్థను నిర్వహించండి.",
+
+  "exactItemMatch": "ఖచ్చితమైన వస్తువు సరిపోలిక",
+  "strongSemanticSimilarity": "బలమైన అర్థ సంబంధం ({{score}}%)",
+  "partialQuantityAvailable": "పాక్షిక పరిమాణం అందుబాటులో ఉంది",
+  "highPriorityNGO": "అధిక ప్రాధాన్యత NGO",
+  "nearbyNGO": "సమీప NGO ({{distance}} కి.మీ)",
+  
+  "matchedNGOs": "సరిపోలిన NGOలు",
+
+  "reasons": "కారణాలు",
+  "markCollected": "సేకరించినట్లు గుర్తించండి",
+  
+
+
+  "assignedDonations": "కేటాయించిన విరాళాలు",
+
+  "ngoDetails": "NGO వివరాలు",
+  "phoneNumber": "ఫోన్ నంబర్",
+  "donorDistance": "దాత దూరం",
+  "ngoDistance": "NGO దూరం",
+  "navigateDonor": "దాత స్థానానికి వెళ్లండి",
+  "navigateNGO": "NGO స్థానానికి వెళ్లండి",
+  "collectDonation": "విరాళాన్ని సేకరించండి",
+  "deliverDonation": "విరాళాన్ని అందించండి",
+ 
+  "waitingAcknowledgement": "ఆమోదం కోసం వేచి ఉంది",
+  "agentAvailable": "ఏజెంట్ అందుబాటులో ఉన్నారు",
+  
+  "deleteDonation": "విరాళాన్ని తొలగించండి",
+  "confirmDeleteDonation": "మీరు ఈ విరాళాన్ని తొలగించాలనుకుంటున్నారా?"
+  
+}
+
+  
+  
+
+
+
+
+
+
+
+
+  
+
+
+
+

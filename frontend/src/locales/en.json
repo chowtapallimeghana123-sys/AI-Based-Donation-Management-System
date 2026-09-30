@@ -1,0 +1,887 @@
+{
+  "appName": "Donate AI",
+
+  "home": "Home",
+  "about": "About",
+  "features": "Features",
+  "contact": "Contact",
+
+  "login": "Login",
+  "register": "Register",
+  "logout": "Logout",
+
+  "donor": "Donor",
+  "ngo": "NGO",
+  "deliveryAgent": "Delivery Agent",
+  "admin": "Admin",
+
+  "dashboard": "Dashboard",
+  "profile": "Profile",
+  "settings": "Settings",
+
+  "welcome": "Welcome",
+  "welcomeMessage": "Welcome to AI Based Donation Management System",
+
+  "heroTitle": "Manage Donations Easily and Effectively with AI",
+
+  "heroDescription": "Use Artificial Intelligence to identify items and deliver them to the right organizations",
+
+  "getStarted": "Get Started",
+  "learnMore": "Learn More",
+
+  "howItWorks": "How It Works",
+
+  "step1": "Scan Donation",
+  "step1Description": "AI camera identifies donation items",
+
+  "step2": "Find Right Organization",
+  "step2Description": "AI matches donations based on NGO requirements",
+
+  "step3": "Pickup and Delivery",
+  "step3Description": "Delivery agents safely deliver donations",
+
+  "aboutTitle": "About Us",
+
+  "aboutDescription": "Donate AI is a modern donation management platform that connects donors, NGOs, and delivery agents using AI technology.",
+
+  "featuresTitle": "Main Features",
+
+  "aiDetection": "AI Object Detection",
+
+  "aiDetectionDescription": "AI automatically identifies donation items using camera",
+
+  "smartMatching": "Smart Matching",
+
+  "smartMatchingDescription": "Matches donations with suitable NGO requirements",
+
+  "pickupScheduling": "Pickup Scheduling",
+
+  "pickupSchedulingDescription": "Easy time management for donation collection",
+
+  "tracking": "Live Tracking",
+
+  "trackingDescription": "Track delivery process in real time",
+
+  "notifications": "Notifications",
+
+  "notificationsDescription": "Receive instant updates at every stage",
+
+  "secure": "Secure",
+
+  "secureDescription": "Your data is managed securely",
+
+  "contactTitle": "Contact Us",
+
+  "contactDescription": "Share your questions and suggestions with us",
+
+  "name": "Name",
+
+  "email": "Email",
+
+  "phone": "Phone Number",
+
+  "message": "Message",
+
+  "submit": "Submit",
+
+  "send": "Send",
+
+  "success": "Success",
+
+  "error": "Error",
+
+  "loading": "Loading",
+
+  "requiredField": "This field is required",
+
+  "loginTitle": "Login to Your Account",
+
+  "registerTitle": "Create New Account",
+
+  "fullName": "Full Name",
+
+  "password": "Password",
+
+  "confirmPassword": "Confirm Password",
+
+  "alreadyHaveAccount": "Already have an account?",
+
+  "dontHaveAccount": "Don't have an account?",
+
+  "loginSuccess": "Login successful",
+
+  "registerSuccess": "Registration successful",
+
+  "invalidCredentials": "Invalid email or password",
+
+  "chooseRole": "Choose Your Role",
+
+  "donorRegistration": "Donor Registration",
+
+  "ngoRegistration": "NGO Registration",
+
+  "agentRegistration": "Delivery Agent Registration"
+  ,
+
+  "donorDashboard": "Donor Dashboard",
+
+  "ngoDashboard": "NGO Dashboard",
+
+  "agentDashboard": "Delivery Agent Dashboard",
+
+  "adminDashboard": "Admin Dashboard",
+
+  "myDonations": "My Donations",
+
+  "allDonations": "All Donations",
+
+  "createDonation": "Create Donation",
+
+  "donationDetails": "Donation Details",
+
+  "donationHistory": "Donation History",
+
+  "itemName": "Item Name",
+
+  "quantity": "Quantity",
+
+  "condition": "Condition",
+
+  "good": "Good",
+
+  "used": "Used",
+
+  "new": "New",
+
+  "uploadImage": "Upload Image",
+
+  "captureImage": "Capture Image",
+
+  "scan": "Scan",
+
+  "aiScanner": "AI Scanner",
+
+  "scanDonation": "Scan Donation",
+
+  "detectingObjects": "Detecting objects...",
+
+  "objectsDetected": "Detected Objects",
+
+  "confidence": "Confidence",
+
+  "aiConfidence": "AI Confidence",
+
+  "addToCart": "Add to Cart",
+
+  "removeFromCart": "Remove from Cart",
+
+  "donationCart": "Donation Cart",
+
+  "emptyCart": "Cart is empty",
+
+  "donateItems": "Donate Items",
+
+  "donationSubmitted": "Donation submitted successfully",
+
+  "status": "Status",
+
+  "submitted": "Submitted",
+
+  "matched": "Matched",
+
+  "packagingNotified": "Packaging Notification Sent",
+
+  "pickupScheduled": "Pickup Scheduled",
+
+  "collected": "Collected",
+
+  "delivered": "Delivered",
+
+  "acknowledged": "Acknowledged",
+
+  "schedulePickup": "Schedule Pickup",
+
+  "pickupDate": "Pickup Date",
+
+  "pickupTime": "Pickup Time",
+
+  "confirmPickup": "Confirm Pickup",
+
+  "matchedNGO": "Matched NGO",
+
+  "recommendedNGOs": "Recommended NGOs",
+
+  "matchScore": "Match Score",
+
+  "matchReason": "Match Reason",
+
+  "ngoName": "NGO Name",
+
+  "ngoAddress": "NGO Address",
+
+  "ngoDemand": "NGO Demands",
+
+  "addDemand": "Add Demand",
+
+  "viewDemand": "View Demands",
+
+  "demandItem": "Required Item",
+
+  "demandQuantity": "Required Quantity",
+
+  "noDonations": "No donations available",
+
+  "acceptDonation": "Accept Donation",
+
+  "rejectDonation": "Reject Donation",
+
+  "accepted": "Accepted",
+
+  "rejected": "Rejected",
+
+  "packagingChecklist": "Packaging Checklist",
+
+  "checkPackaging": "Check Packaging",
+
+  "packageReady": "Package Ready",
+
+  "delivery": "Delivery",
+
+  "deliveryStatus": "Delivery Status",
+
+  "available": "Available",
+
+  "unavailable": "Unavailable",
+
+  "agentName": "Agent Name",
+
+  "agentPhone": "Agent Phone",
+
+  "assignAgent": "Assign Agent",
+
+  "liveLocation": "Live Location",
+
+  "trackDelivery": "Track Delivery",
+
+  "locationPermission": "Location permission required",
+
+  "notificationsTitle": "Notifications",
+
+  "noNotifications": "No notifications available",
+
+  "markAsRead": "Mark as Read",
+
+  "deleteNotification": "Delete Notification",
+
+  "date": "Date",
+
+  "time": "Time",
+
+  "save": "Save",
+
+  "update": "Update",
+
+  "delete": "Delete",
+
+  "cancel": "Cancel",
+
+  "search": "Search",
+
+  "filter": "Filter",
+
+  "refresh": "Refresh",
+
+  "noData": "No data available"
+  ,
+
+  "adminPanel": "Admin Panel",
+
+  "manageUsers": "Manage Users",
+
+  "manageDonors": "Manage Donors",
+
+  "manageNGOs": "Manage NGOs",
+
+  "manageAgents": "Manage Delivery Agents",
+
+  "users": "Users",
+
+  "donors": "Donors",
+
+  "ngos": "NGOs",
+
+  "agents": "Agents",
+
+  "totalUsers": "Total Users",
+
+  "totalDonors": "Total Donors",
+
+  "totalNGOs": "Total NGOs",
+
+  "totalAgents": "Total Agents",
+
+  "totalDonations": "Total Donations",
+
+  "analytics": "Analytics",
+
+  "reports": "Reports",
+
+  "donationAnalytics": "Donation Analytics",
+
+  "userAnalytics": "User Analytics",
+
+  "monthlyDonations": "Monthly Donations",
+
+  "completedDonations": "Completed Donations",
+
+  "pendingDonations": "Pending Donations",
+
+  "export": "Export",
+
+  "exportCSV": "Export CSV",
+
+  "viewDetails": "View Details",
+
+  "actions": "Actions",
+
+  "edit": "Edit",
+
+  "createdAt": "Created At",
+
+  "updatedAt": "Updated At",
+
+  "account": "Account",
+
+  "changePassword": "Change Password",
+
+  "currentPassword": "Current Password",
+
+  "newPassword": "New Password",
+
+  "saveChanges": "Save Changes",
+
+  "passwordChanged": "Password changed successfully",
+
+  "profileUpdated": "Profile updated successfully",
+
+  "address": "Address",
+
+  "city": "City",
+
+  "state": "State",
+
+  "country": "Country",
+
+  "latitude": "Latitude",
+
+  "longitude": "Longitude",
+
+  "selectLanguage": "Select Language",
+
+  "english": "English",
+
+  "telugu": "Telugu",
+
+  "tamil": "Tamil",
+
+  "kannada": "Kannada",
+
+  "hindi": "Hindi",
+
+  "languageChanged": "Language changed successfully",
+
+  "homePage": "Home Page",
+
+  "whyChooseUs": "Why Choose Us",
+
+  "community": "Community",
+
+  "helpPeople": "Help People",
+
+  "foodDonation": "Food Donation",
+
+  "clothesDonation": "Clothes Donation",
+
+  "bookDonation": "Book Donation",
+
+  "electronicsDonation": "Electronics Donation",
+
+  "donationTypes": "Donation Types",
+
+  "recentDonations": "Recent Donations",
+
+  "recentActivity": "Recent Activity",
+
+  "viewAll": "View All",
+
+  "learn": "Learn",
+
+  "support": "Support",
+
+  "helpCenter": "Help Center",
+
+  "faq": "Frequently Asked Questions",
+
+  "privacyPolicy": "Privacy Policy",
+
+  "termsConditions": "Terms and Conditions",
+
+  "copyright": "© 2026 Donate AI. All Rights Reserved.",
+
+  "footerDescription": "A smart donation platform helping society through AI technology",
+
+  "somethingWentWrong": "Something went wrong",
+
+  "tryAgain": "Try Again",
+
+  "serverError": "Server Error",
+
+  "networkError": "Network Error",
+
+  "connectionFailed": "Connection Failed",
+
+  "loadingData": "Loading Data",
+
+  "pleaseWait": "Please wait",
+
+  "operationSuccess": "Operation successful",
+
+  "operationFailed": "Operation failed",
+
+  "confirmDelete": "Are you sure you want to delete?",
+
+  "yes": "Yes",
+
+  "no": "No",
+
+  "close": "Close",
+
+  "next": "Next",
+
+  "previous": "Previous",
+
+  "finish": "Finish"
+  ,
+
+  "welcomeBack": "Welcome Back",
+
+  "createAccount": "Create Account",
+
+  "enterEmail": "Enter your email",
+
+  "enterPassword": "Enter your password",
+
+  "enterName": "Enter your name",
+
+  "enterPhone": "Enter your phone number",
+
+  "enterAddress": "Enter your address",
+
+  "emailRequired": "Email is required",
+
+  "passwordRequired": "Password is required",
+
+  "nameRequired": "Name is required",
+
+  "phoneRequired": "Phone number is required",
+
+  "addressRequired": "Address is required",
+
+  "passwordMismatch": "Passwords do not match",
+
+  "passwordLength": "Password must contain at least 6 characters",
+
+  "invalidEmail": "Invalid email address",
+
+  "invalidPhone": "Invalid phone number",
+
+  "userNotFound": "User not found",
+
+  "emailAlreadyExists": "This email already exists",
+
+  "registrationFailed": "Registration failed",
+
+  "loginFailed": "Login failed",
+
+  "logoutSuccess": "Logout successful",
+
+  "unauthorized": "Unauthorized",
+
+  "accessDenied": "Access denied",
+
+  "sessionExpired": "Your session has expired. Please login again",
+
+  "uploadSuccess": "Image uploaded successfully",
+
+  "uploadFailed": "Image upload failed",
+
+  "imageRequired": "Please select an image",
+
+  "cameraPermission": "Camera permission required",
+
+  "cameraError": "Problem starting camera",
+
+  "noObjectsFound": "No objects found",
+
+  "scanAgain": "Scan Again",
+
+  "invalidDonation": "Invalid donation",
+
+  "donationCreated": "Donation created successfully",
+
+  "donationUpdated": "Donation updated successfully",
+
+  "donationDeleted": "Donation deleted successfully",
+
+  "donationAccepted": "Donation accepted",
+
+  "donationRejected": "Donation rejected",
+
+  "pickupScheduledSuccess": "Pickup scheduled successfully",
+
+  "collectionCompleted": "Donation collection completed",
+
+  "deliveryCompleted": "Delivery completed",
+
+  "acknowledgementReceived": "Acknowledgement received",
+
+  "ngoRegistered": "NGO registered successfully",
+
+  "donorRegistered": "Donor registered successfully",
+
+  "agentRegistered": "Delivery agent registered successfully",
+
+  "demandAdded": "Demand added successfully",
+
+  "demandUpdated": "Demand updated successfully",
+
+  "noMatchingNGO": "No matching NGO found",
+
+  "matchingInProgress": "NGO matching is in progress",
+
+  "findingBestMatch": "Finding the best match",
+
+  "estimatedTime": "Estimated Time",
+
+  "distance": "Distance",
+
+  "km": "km",
+
+  "online": "Online",
+
+  "offline": "Offline",
+
+  "active": "Active",
+
+  "inactive": "Inactive",
+
+  "statusUpdated": "Status updated successfully",
+
+  "notificationDeleted": "Notification deleted",
+
+  "allCaughtUp": "You are all caught up",
+
+  "thankYou": "Thank You",
+
+  "makeDifference": "Make a Difference",
+
+  "joinCommunity": "Join Our Community",
+
+  "startDonating": "Start Donating",
+
+  "giveHope": "Give Hope",
+
+  "saveResources": "Save Resources",
+
+  "smartDonation": "Smart Donation",
+
+  "futureOfGiving": "Future of Giving",
+
+  "aiPowered": "AI Powered",
+
+  "technologyForGood": "Technology for Good",
+
+  "connectPeople": "Connect People",
+
+  "togetherWeCanHelp": "Together We Can Help",
+
+  "end": "End",
+  "donorSubtitle": "Manage your donations and help people in need",
+  "geoNotSupported": "Geolocation is not supported by your browser",
+
+"locationShared": "Location shared successfully",
+
+"locationUpdateFailed": "Failed to update location",
+
+"locationDenied": "Location permission denied",
+
+"refreshLocation": "Refresh Location",
+"loadingDonations":"Loading donations...",
+"ngoSubtitle": "Manage your NGO demands and receive donations efficiently",
+"notAvailable": "Not Available",
+"addDonationDemand": "Add Donation Demand",
+"yourDemands": "Your Demands",
+"loadingDashboard":"Loading dashboard...",
+"totalDemands":"Total Demands",
+"pending":"Pending",
+"addNewDemand":"Add New Demand",
+"high":"High",
+"medium":"Medium",
+"low":"Low",
+"saveDemand":"Save Demand",
+"demandAddedSuccess":"Demand Added Successfully",
+"demandSaveFailed":"Failed to save demand",
+"currentDemands":"Current Demands",
+"noDemandsAvailable":"No demands available.",
+"item":"Item",
+"priority":"Priority",
+"expiry":"Expiry",
+  
+  
+  
+  "selectDeliveryAgent": "Select Delivery Agent",
+  
+  "selectDateTimeAgent": "Please select date, time and delivery agent.",
+  
+  "pickupScheduleFailed": "Failed to schedule pickup",
+  
+
+  
+
+  "acceptedNGO": "Accepted NGO",
+
+  "trackAgent": "Track Agent",
+
+  "donationProgress": "Donation Progress",
+
+  "liveTracking": "Live Tracking",
+  "currentStatus": "Current Status",
+
+  "kmAway": "km away",
+  "calculatingDistance": "Calculating distance",
+
+  "is": "is",
+  "away": "away",
+
+  "donationCompletedSuccessfully": "Donation completed successfully",
+
+  "donationTrackingEnabled": "Donation Tracking Enabled",
+
+  "deleteDonation": "Are you sure you want to delete this donation?",
+
+  "unableDeleteDonation": "Unable to delete donation",
+  
+  "startDonation": "Start Donation",
+  "joinNGO": "Join as NGO",
+
+  "importantFeatures": "Key Features",
+
+  
+  "aiScannerDesc": "Automatically identifies donated items using AI and creates an accurate inventory.",
+
+  
+  "smartMatchingDesc": "Matches donations with the most suitable NGOs based on their needs and location.",
+
+  "pickupTracking": "Pickup Tracking",
+  "pickupTrackingDesc": "Track donation pickup and delivery in real time.",
+
+  "ngoNetwork": "NGO Network",
+  "ngoNetworkDesc": "Connect with trusted NGOs to ensure donations reach those who need them most.",
+
+  "howWorks": "How It Works",
+
+  "step1Title": "Register Your Donation",
+  "step1Desc": "Upload or scan a photo of your donation. AI automatically identifies the items and prepares the donation list.",
+
+  "step2Title": "AI Matches Your Donation",
+  "step2Desc": "Our AI intelligently matches your donation with NGOs based on their current needs, location, and priority.",
+
+  "step3Title": "Pickup & Delivery",
+  "step3Desc": "A delivery agent collects your donation and safely delivers it to the selected NGO. You can track the entire process live.",
+
+  "ctaTitle": "Make a Difference Today",
+  "ctaDescription": "Donate your useful items with the power of AI and help those in need quickly and efficiently.",
+
+  "donateNow": "Donate Now",
+  
+  "read": "Read",
+  "markRead": "Mark as Read",
+  
+
+  "newDonationAvailable": "New donation available: {{item}} (Quantity: {{quantity}}). Priority: {{priority}}",
+
+  "pickupScheduledMessage": "Pickup scheduled on {{pickup_date}} at {{pickup_time}}",
+
+  "packagingNotification": "Please prepare your {{item}} donation for pickup",
+
+  
+
+  "donationAcceptedNGO": "Donation request accepted for {{item}}",
+
+  "donationCollected": "Donation collected successfully",
+
+  "donationDelivered": "Donation delivered successfully",
+
+  "donationCompleted": "Donation completed successfully",
+  "deliveryDashboard": "Delivery Dashboard",
+"deliveryAgentLogin": "Delivery Agent Login",
+"agent": "Agent",
+"back": "Back",
+
+  "donorPortal": "Donor Portal",
+  "aiDonationSystem": "AI Donation System",
+  "aiDonationScanner": "AI Donation Scanner",
+
+  "noFileChosen": "No file chosen",
+  "startCamera": "Start Camera",
+  "detectDonation": "Detect Donation",
+
+  "detectionResults": "Detection Results",
+  "noItemsDetected": "No Items Detected",
+
+  "ourImpact": "Our Impact",
+
+  "donationItemsProcessed": "Donation Items Processed",
+  "verifiedNGOPartners": "Verified NGO Partners",
+  "aiDetectionAccuracy": "AI Detection Accuracy",
+  
+  "unknownItem": "Unknown Item",
+  "aiDetectionFailed": "AI Detection Failed",
+  "capture": "Capture",
+  "stop": "Stop",
+  
+  "detecting": "Detecting...",
+  
+  "capturedImage": "Captured Image",
+  
+  
+  
+  "cannotDonate": "Cannot Donate",
+  
+  "personCannotDonate": "Person cannot be donated",
+  
+  "ngoSelectedSuccessfully": "🎉 NGO selected successfully!",
+
+  
+  "cannotDonateItem": "{{item}} cannot be donated",
+  "donateitems":"Donate Items",
+  
+"pleaseLoginAgain": "Please login again.",
+
+"selectNGOMessage": "Please select an NGO.",
+"donationFailed": "Donation failed.",
+
+"ngoSelectionFailed": "NGO selection failed.",
+"saving": "Saving...",
+
+"noInstructionsAvailable": "No instructions available.",
+"noNGONeedsItem": "No NGO currently needs this item.",
+
+
+
+"locationUnavailable": "Location unavailable",
+"selected": "Selected",
+"donateToThisNGO": "Donate to this NGO",
+"whyRecommended": "Why Recommended?",
+
+"expiryDate": "Expiry Date",
+
+"incomingDonations": "Incoming Donations",
+
+"accept": "Accept",
+"pickup": "Pickup",
+"packaging": "Packaging",
+"aiMatch": "AI Match",
+
+"fair": "Fair",
+"poor": "Poor",
+"pickupDetails": "Pickup Details",
+
+"donorDetails": "Donor Details",
+
+"collect": "Collect",
+"deliver": "Deliver",
+"acknowledge": "Acknowledge",
+"choosePortal": "Choose Your Portal",
+
+
+"donorPortalDesc": "Donate items to people in need.",
+
+"ngoPortal": "NGO",
+"ngoPortalDesc": "Manage demands and receive donations.",
+
+
+"deliveryAgentDesc": "Pick up and deliver donations.",
+
+
+"adminPortalDesc": "Manage the entire system.",
+
+  "exactItemMatch": "Exact item match",
+  "strongSemanticSimilarity": "Strong semantic similarity ({{score}}%)",
+  "partialQuantityAvailable": "Partial quantity available",
+  "highPriorityNGO": "High priority NGO",
+  "nearbyNGO": "Nearby NGO ({{distance}} km)",
+  
+  "matchedNGOs": "Matched NGOs",
+ 
+  "reasons": "Reasons",
+  "markCollected": "Mark Collected",
+  
+ 
+  "assignedDonations": "Assigned Donations",
+ 
+  "ngoDetails": "NGO Details",
+  "phoneNumber": "Phone Number",
+  "donorDistance": "Donor Distance",
+  "ngoDistance": "NGO Distance",
+  "navigateDonor": "Navigate Donor",
+  "navigateNGO": "Navigate NGO",
+  "collectDonation": "Collect Donation",
+  "deliverDonation": "Deliver Donation",
+
+  "waitingAcknowledgement": "Waiting for Acknowledgement",
+  "agentAvailable": "Agent Available",
+  
+ 
+  "confirmDeleteDonation": "Are you sure you want to delete this donation?"
+  
+}
+  
+  
+  
+  
+  
+
+
+  
+ 
+
+  
+
+
+  
+
+
+
+
+
+
+
+
+
+
+  
+  
+
+  
+
+
+
+
+
+  
+
+
+  
+  
+

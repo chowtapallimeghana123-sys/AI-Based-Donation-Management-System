@@ -1,0 +1,869 @@
+{
+  "appName": "ಡೊನೇಟ್ AI",
+
+  "home": "ಮುಖಪುಟ",
+  "about": "ನಮ್ಮ ಬಗ್ಗೆ",
+  "features": "ವೈಶಿಷ್ಟ್ಯಗಳು",
+  "contact": "ಸಂಪರ್ಕಿಸಿ",
+
+  "login": "ಲಾಗಿನ್",
+  "register": "ನೋಂದಣಿ",
+  "logout": "ಲಾಗ್ ಔಟ್",
+
+  "donor": "ದಾನಿ",
+  "ngo": "ಸ್ವಯಂಸೇವಾ ಸಂಸ್ಥೆ",
+  "deliveryAgent": "ವಿತರಣೆ ಏಜೆಂಟ್",
+  "admin": "ನಿರ್ವಾಹಕ",
+
+  "dashboard": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+  "profile": "ಪ್ರೊಫೈಲ್",
+  "settings": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+
+  "welcome": "ಸ್ವಾಗತ",
+  "welcomeMessage": "AI ಆಧಾರಿತ ದಾನ ನಿರ್ವಹಣಾ ವ್ಯವಸ್ಥೆಗೆ ಸ್ವಾಗತ",
+
+  "heroTitle": "AI ಮೂಲಕ ದಾನಗಳನ್ನು ಸುಲಭವಾಗಿ ಮತ್ತು ಪರಿಣಾಮಕಾರಿಯಾಗಿ ನಿರ್ವಹಿಸಿ",
+
+  "heroDescription": "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯನ್ನು ಬಳಸಿಕೊಂಡು ವಸ್ತುಗಳನ್ನು ಗುರುತಿಸಿ ಮತ್ತು ಸರಿಯಾದ ಸಂಸ್ಥೆಗಳಿಗೆ ತಲುಪಿಸಿ",
+
+  "getStarted": "ಪ್ರಾರಂಭಿಸಿ",
+  "learnMore": "ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ",
+
+  "howItWorks": "ಇದು ಹೇಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ",
+
+  "step1": "ದಾನವನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ",
+  "step1Description": "AI ಕ್ಯಾಮೆರಾ ಮೂಲಕ ವಸ್ತುಗಳನ್ನು ಗುರುತಿಸುತ್ತದೆ",
+
+  "step2": "ಸರಿಯಾದ ಸಂಸ್ಥೆಯನ್ನು ಹುಡುಕಿ",
+  "step2Description": "AI ಅಗತ್ಯಗಳ ಆಧಾರದ ಮೇಲೆ NGO ಅನ್ನು ಹೊಂದಿಸುತ್ತದೆ",
+
+  "step3": "ಪಿಕಪ್ ಮತ್ತು ವಿತರಣೆ",
+  "step3Description": "ವಿತರಣೆ ಏಜೆಂಟ್‌ಗಳು ದಾನಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ತಲುಪಿಸುತ್ತಾರೆ",
+
+  "aboutTitle": "ನಮ್ಮ ಬಗ್ಗೆ",
+
+  "aboutDescription": "Donate AI ಎನ್ನುವುದು AI ತಂತ್ರಜ್ಞಾನವನ್ನು ಬಳಸಿಕೊಂಡು ದಾನಿಗಳು, NGOಗಳು ಮತ್ತು ವಿತರಣೆ ಏಜೆಂಟ್‌ಗಳನ್ನು ಸಂಪರ್ಕಿಸುವ ಆಧುನಿಕ ದಾನ ನಿರ್ವಹಣಾ ವೇದಿಕೆಯಾಗಿದೆ.",
+
+  "featuresTitle": "ಮುಖ್ಯ ವೈಶಿಷ್ಟ್ಯಗಳು",
+
+  "aiDetection": "AI ವಸ್ತು ಗುರುತಿಸುವಿಕೆ",
+
+  "aiDetectionDescription": "ಕ್ಯಾಮೆರಾ ಮೂಲಕ ದಾನದ ವಸ್ತುಗಳನ್ನು AI ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಗುರುತಿಸುತ್ತದೆ",
+
+  "smartMatching": "ಸ್ಮಾರ್ಟ್ ಹೊಂದಾಣಿಕೆ",
+
+  "smartMatchingDescription": "ದಾನಗಳನ್ನು ಸರಿಯಾದ NGO ಅಗತ್ಯಗಳೊಂದಿಗೆ ಹೊಂದಿಸುತ್ತದೆ",
+
+  "pickupScheduling": "ಪಿಕಪ್ ವೇಳಾಪಟ್ಟಿ",
+
+  "pickupSchedulingDescription": "ದಾನ ಸಂಗ್ರಹಣೆಗೆ ಸುಲಭವಾದ ಸಮಯ ನಿರ್ವಹಣೆ",
+
+  "tracking": "ಲೈವ್ ಟ್ರ್ಯಾಕಿಂಗ್",
+
+  "trackingDescription": "ವಿತರಣೆ ಪ್ರಕ್ರಿಯೆಯನ್ನು ನೈಜ ಸಮಯದಲ್ಲಿ ಟ್ರ್ಯಾಕ್ ಮಾಡಿ",
+
+  "notifications": "ಅಧಿಸೂಚನೆಗಳು",
+
+  "notificationsDescription": "ಪ್ರತಿ ಹಂತದಲ್ಲೂ ತಕ್ಷಣದ ಮಾಹಿತಿಯನ್ನು ಪಡೆಯಿರಿ",
+
+  "secure": "ಸುರಕ್ಷಿತ",
+
+  "secureDescription": "ನಿಮ್ಮ ಡೇಟಾವನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ನಿರ್ವಹಿಸಲಾಗುತ್ತದೆ",
+
+  "contactTitle": "ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ",
+
+  "contactDescription": "ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳು ಮತ್ತು ಸಲಹೆಗಳನ್ನು ನಮ್ಮೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳಿ",
+
+  "name": "ಹೆಸರು",
+
+  "email": "ಇಮೇಲ್",
+
+  "phone": "ಫೋನ್ ಸಂಖ್ಯೆ",
+
+  "message": "ಸಂದೇಶ",
+
+  "submit": "ಸಲ್ಲಿಸಿ",
+
+  "send": "ಕಳುಹಿಸಿ",
+
+  "success": "ಯಶಸ್ಸು",
+
+  "error": "ದೋಷ",
+
+  "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ",
+
+  "requiredField": "ಈ ಕ್ಷೇತ್ರ ಅಗತ್ಯವಿದೆ",
+
+  "loginTitle": "ನಿಮ್ಮ ಖಾತೆಗೆ ಲಾಗಿನ್ ಮಾಡಿ",
+
+  "registerTitle": "ಹೊಸ ಖಾತೆಯನ್ನು ರಚಿಸಿ",
+
+  "fullName": "ಪೂರ್ಣ ಹೆಸರು",
+
+  "password": "ಪಾಸ್‌ವರ್ಡ್",
+
+  "confirmPassword": "ಪಾಸ್‌ವರ್ಡ್ ದೃಢೀಕರಿಸಿ",
+
+  "alreadyHaveAccount": "ಈಗಾಗಲೇ ಖಾತೆ ಇದೆಯೇ?",
+
+  "dontHaveAccount": "ಖಾತೆ ಇಲ್ಲವೇ?",
+
+  "loginSuccess": "ಲಾಗಿನ್ ಯಶಸ್ವಿಯಾಗಿದೆ",
+
+  "registerSuccess": "ನೋಂದಣಿ ಯಶಸ್ವಿಯಾಗಿದೆ",
+
+  "invalidCredentials": "ತಪ್ಪಾದ ಇಮೇಲ್ ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್",
+
+  "chooseRole": "ನಿಮ್ಮ ಪಾತ್ರವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+
+  "donorRegistration": "ದಾನಿ ನೋಂದಣಿ",
+
+  "ngoRegistration": "NGO ನೋಂದಣಿ",
+
+  "agentRegistration": "ವಿತರಣೆ ಏಜೆಂಟ್ ನೋಂದಣಿ"
+  ,
+
+  "donorDashboard": "ದಾನಿ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+
+  "ngoDashboard": "NGO ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+
+  "agentDashboard": "ವಿತರಣೆ ಏಜೆಂಟ್ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+
+  "adminDashboard": "ನಿರ್ವಾಹಕ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+
+  "myDonations": "ನನ್ನ ದಾನಗಳು",
+
+  "allDonations": "ಎಲ್ಲಾ ದಾನಗಳು",
+
+  "createDonation": "ದಾನವನ್ನು ರಚಿಸಿ",
+
+  "donationDetails": "ದಾನದ ವಿವರಗಳು",
+
+  "donationHistory": "ದಾನದ ಇತಿಹಾಸ",
+
+  "itemName": "ವಸ್ತುವಿನ ಹೆಸರು",
+
+  "quantity": "ಪ್ರಮಾಣ",
+
+  "condition": "ಸ್ಥಿತಿ",
+
+  "good": "ಉತ್ತಮ",
+
+  "used": "ಬಳಸಿದ",
+
+  "new": "ಹೊಸದು",
+
+  "uploadImage": "ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+
+  "captureImage": "ಚಿತ್ರ ತೆಗೆಯಿರಿ",
+
+  "scan": "ಸ್ಕ್ಯಾನ್",
+
+  "aiScanner": "AI ಸ್ಕ್ಯಾನರ್",
+
+  "scanDonation": "ದಾನವನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ",
+
+  "detectingObjects": "ವಸ್ತುಗಳನ್ನು ಗುರುತಿಸಲಾಗುತ್ತಿದೆ...",
+
+  "objectsDetected": "ಗುರುತಿಸಲಾದ ವಸ್ತುಗಳು",
+
+  "confidence": "ವಿಶ್ವಾಸ ಮಟ್ಟ",
+
+  "aiConfidence": "AI ವಿಶ್ವಾಸ ಮಟ್ಟ",
+
+  "addToCart": "ಕಾರ್ಟ್‌ಗೆ ಸೇರಿಸಿ",
+
+  "removeFromCart": "ಕಾರ್ಟ್‌ನಿಂದ ತೆಗೆದುಹಾಕಿ",
+
+  "donationCart": "ದಾನ ಕಾರ್ಟ್",
+
+  "emptyCart": "ಕಾರ್ಟ್ ಖಾಲಿಯಾಗಿದೆ",
+
+  "donateItems": "ವಸ್ತುಗಳನ್ನು ದಾನ ಮಾಡಿ",
+
+  "donationSubmitted": "ದಾನ ಯಶಸ್ವಿಯಾಗಿ ಸಲ್ಲಿಸಲಾಗಿದೆ",
+
+  "status": "ಸ್ಥಿತಿ",
+
+  "submitted": "ಸಲ್ಲಿಸಲಾಗಿದೆ",
+
+  "matched": "ಹೊಂದಿಸಲಾಗಿದೆ",
+
+  "packagingNotified": "ಪ್ಯಾಕೇಜಿಂಗ್ ಮಾಹಿತಿ ಕಳುಹಿಸಲಾಗಿದೆ",
+
+  "pickupScheduled": "ಪಿಕಪ್ ನಿಗದಿಪಡಿಸಲಾಗಿದೆ",
+
+  "collected": "ಸಂಗ್ರಹಿಸಲಾಗಿದೆ",
+
+  "delivered": "ತಲುಪಿಸಲಾಗಿದೆ",
+
+  "acknowledged": "ದೃಢೀಕರಿಸಲಾಗಿದೆ",
+
+  "schedulePickup": "ಪಿಕಪ್ ನಿಗದಿಪಡಿಸಿ",
+
+  "pickupDate": "ಪಿಕಪ್ ದಿನಾಂಕ",
+
+  "pickupTime": "ಪಿಕಪ್ ಸಮಯ",
+
+  "confirmPickup": "ಪಿಕಪ್ ದೃಢೀಕರಿಸಿ",
+
+  "matchedNGO": "ಹೊಂದಿಸಲಾದ NGO",
+
+  "recommendedNGOs": "ಶಿಫಾರಸು ಮಾಡಿದ NGOಗಳು",
+
+  "matchScore": "ಹೊಂದಾಣಿಕೆ ಅಂಕ",
+
+  "matchReason": "ಹೊಂದಾಣಿಕೆಯ ಕಾರಣ",
+
+  "ngoName": "NGO ಹೆಸರು",
+
+  "ngoAddress": "NGO ವಿಳಾಸ",
+
+  "ngoDemand": "NGO ಅಗತ್ಯಗಳು",
+
+  "addDemand": "ಅಗತ್ಯವನ್ನು ಸೇರಿಸಿ",
+
+  "viewDemand": "ಅಗತ್ಯಗಳನ್ನು ವೀಕ್ಷಿಸಿ",
+
+  "demandItem": "ಅಗತ್ಯವಿರುವ ವಸ್ತು",
+
+  "demandQuantity": "ಅಗತ್ಯ ಪ್ರಮಾಣ",
+
+  "noDonations": "ಯಾವುದೇ ದಾನಗಳು ಲಭ್ಯವಿಲ್ಲ",
+
+  "acceptDonation": "ದಾನವನ್ನು ಸ್ವೀಕರಿಸಿ",
+
+  "rejectDonation": "ದಾನವನ್ನು ತಿರಸ್ಕರಿಸಿ",
+
+  "accepted": "ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+
+  "rejected": "ತಿರಸ್ಕರಿಸಲಾಗಿದೆ",
+
+  "packagingChecklist": "ಪ್ಯಾಕೇಜಿಂಗ್ ಪರಿಶೀಲನಾ ಪಟ್ಟಿ",
+
+  "checkPackaging": "ಪ್ಯಾಕೇಜಿಂಗ್ ಪರಿಶೀಲಿಸಿ",
+
+  "packageReady": "ಪ್ಯಾಕೇಜ್ ಸಿದ್ಧವಾಗಿದೆ",
+
+  "delivery": "ವಿತರಣೆ",
+
+  "deliveryStatus": "ವಿತರಣಾ ಸ್ಥಿತಿ",
+
+  "available": "ಲಭ್ಯವಿದೆ",
+
+  "unavailable": "ಲಭ್ಯವಿಲ್ಲ",
+
+  "agentName": "ಏಜೆಂಟ್ ಹೆಸರು",
+
+  "agentPhone": "ಏಜೆಂಟ್ ಫೋನ್",
+
+  "assignAgent": "ಏಜೆಂಟ್ ಅನ್ನು ನಿಯೋಜಿಸಿ",
+
+  "liveLocation": "ಲೈವ್ ಸ್ಥಳ",
+
+  "trackDelivery": "ವಿತರಣೆಯನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ",
+
+  "locationPermission": "ಸ್ಥಳ ಅನುಮತಿ ಅಗತ್ಯವಿದೆ",
+
+  "notificationsTitle": "ಅಧಿಸೂಚನೆಗಳು",
+
+  "noNotifications": "ಯಾವುದೇ ಅಧಿಸೂಚನೆಗಳಿಲ್ಲ",
+
+  "markAsRead": "ಓದಿದಂತೆ ಗುರುತಿಸಿ",
+
+  "deleteNotification": "ಅಧಿಸೂಚನೆಯನ್ನು ಅಳಿಸಿ",
+
+  "date": "ದಿನಾಂಕ",
+
+  "time": "ಸಮಯ",
+
+  "save": "ಉಳಿಸಿ",
+
+  "update": "ನವೀಕರಿಸಿ",
+
+  "delete": "ಅಳಿಸಿ",
+
+  "cancel": "ರದ್ದುಮಾಡಿ",
+
+  "search": "ಹುಡುಕಿ",
+
+  "filter": "ಫಿಲ್ಟರ್",
+
+  "refresh": "ರಿಫ್ರೆಶ್",
+
+  "noData": "ಯಾವುದೇ ಮಾಹಿತಿ ಲಭ್ಯವಿಲ್ಲ"
+  ,
+
+  "adminPanel": "ನಿರ್ವಾಹಕ ಪ್ಯಾನಲ್",
+
+  "manageUsers": "ಬಳಕೆದಾರರ ನಿರ್ವಹಣೆ",
+
+  "manageDonors": "ದಾನಿಗಳ ನಿರ್ವಹಣೆ",
+
+  "manageNGOs": "NGO ನಿರ್ವಹಣೆ",
+
+  "manageAgents": "ವಿತರಣೆ ಏಜೆಂಟ್ ನಿರ್ವಹಣೆ",
+
+  "users": "ಬಳಕೆದಾರರು",
+
+  "donors": "ದಾನಿಗಳು",
+
+  "ngos": "NGOಗಳು",
+
+  "agents": "ಏಜೆಂಟ್‌ಗಳು",
+
+  "totalUsers": "ಒಟ್ಟು ಬಳಕೆದಾರರು",
+
+  "totalDonors": "ಒಟ್ಟು ದಾನಿಗಳು",
+
+  "totalNGOs": "ಒಟ್ಟು NGOಗಳು",
+
+  "totalAgents": "ಒಟ್ಟು ಏಜೆಂಟ್‌ಗಳು",
+
+  "totalDonations": "ಒಟ್ಟು ದಾನಗಳು",
+
+  "analytics": "ವಿಶ್ಲೇಷಣೆ",
+
+  "reports": "ವರದಿಗಳು",
+
+  "donationAnalytics": "ದಾನ ವಿಶ್ಲೇಷಣೆ",
+
+  "userAnalytics": "ಬಳಕೆದಾರರ ವಿಶ್ಲೇಷಣೆ",
+
+  "monthlyDonations": "ಮಾಸಿಕ ದಾನಗಳು",
+
+  "completedDonations": "ಪೂರ್ಣಗೊಂಡ ದಾನಗಳು",
+
+  "pendingDonations": "ಬಾಕಿ ಇರುವ ದಾನಗಳು",
+
+  "export": "ರಫ್ತು",
+
+  "exportCSV": "CSV ರಫ್ತು ಮಾಡಿ",
+
+  "viewDetails": "ವಿವರಗಳನ್ನು ವೀಕ್ಷಿಸಿ",
+
+  "actions": "ಕ್ರಿಯೆಗಳು",
+
+  "edit": "ತಿದ್ದುಪಡಿ",
+
+  "createdAt": "ರಚಿಸಿದ ದಿನಾಂಕ",
+
+  "updatedAt": "ನವೀಕರಿಸಿದ ದಿನಾಂಕ",
+
+  "account": "ಖಾತೆ",
+
+  "changePassword": "ಪಾಸ್‌ವರ್ಡ್ ಬದಲಾಯಿಸಿ",
+
+  "currentPassword": "ಪ್ರಸ್ತುತ ಪಾಸ್‌ವರ್ಡ್",
+
+  "newPassword": "ಹೊಸ ಪಾಸ್‌ವರ್ಡ್",
+
+  "saveChanges": "ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಿ",
+
+  "passwordChanged": "ಪಾಸ್‌ವರ್ಡ್ ಯಶಸ್ವಿಯಾಗಿ ಬದಲಾಯಿಸಲಾಗಿದೆ",
+
+  "profileUpdated": "ಪ್ರೊಫೈಲ್ ಯಶಸ್ವಿಯಾಗಿ ನವೀಕರಿಸಲಾಗಿದೆ",
+
+  "address": "ವಿಳಾಸ",
+
+  "city": "ನಗರ",
+
+  "state": "ರಾಜ್ಯ",
+
+  "country": "ದೇಶ",
+
+  "latitude": "ಅಕ್ಷಾಂಶ",
+
+  "longitude": "ರೇಖಾಂಶ",
+
+  "selectLanguage": "ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+
+  "english": "ಇಂಗ್ಲಿಷ್",
+
+  "telugu": "ತೆಲುಗು",
+
+  "tamil": "ತಮಿಳು",
+
+  "kannada": "ಕನ್ನಡ",
+
+  "languageChanged": "ಭಾಷೆ ಬದಲಾಯಿಸಲಾಗಿದೆ",
+
+  "homePage": "ಮುಖಪುಟ",
+
+  "whyChooseUs": "ನಮ್ಮನ್ನು ಏಕೆ ಆಯ್ಕೆ ಮಾಡಬೇಕು",
+
+  "community": "ಸಮುದಾಯ",
+
+  "helpPeople": "ಜನರಿಗೆ ಸಹಾಯ ಮಾಡಿ",
+
+  "foodDonation": "ಆಹಾರ ದಾನ",
+
+  "clothesDonation": "ಬಟ್ಟೆ ದಾನ",
+
+  "bookDonation": "ಪುಸ್ತಕ ದಾನ",
+
+  "electronicsDonation": "ಎಲೆಕ್ಟ್ರಾನಿಕ್ ವಸ್ತುಗಳ ದಾನ",
+
+  "donationTypes": "ದಾನದ ವಿಧಗಳು",
+
+  "recentDonations": "ಇತ್ತೀಚಿನ ದಾನಗಳು",
+
+  "recentActivity": "ಇತ್ತೀಚಿನ ಚಟುವಟಿಕೆಗಳು",
+
+  "viewAll": "ಎಲ್ಲವನ್ನೂ ವೀಕ್ಷಿಸಿ",
+
+  "learn": "ಕಲಿಯಿರಿ",
+
+  "support": "ಬೆಂಬಲ",
+
+  "helpCenter": "ಸಹಾಯ ಕೇಂದ್ರ",
+
+  "faq": "ಪದೇ ಪದೇ ಕೇಳಲಾಗುವ ಪ್ರಶ್ನೆಗಳು",
+
+  "privacyPolicy": "ಗೌಪ್ಯತಾ ನೀತಿ",
+
+  "termsConditions": "ನಿಯಮಗಳು ಮತ್ತು ಷರತ್ತುಗಳು",
+
+  "copyright": "© 2026 Donate AI. ಎಲ್ಲಾ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.",
+
+  "footerDescription": "AI ತಂತ್ರಜ್ಞಾನದ ಮೂಲಕ ಸಮಾಜಕ್ಕೆ ಸಹಾಯ ಮಾಡುವ ಸ್ಮಾರ್ಟ್ ದಾನ ವೇದಿಕೆ",
+
+  "somethingWentWrong": "ಏನೋ ತಪ್ಪಾಗಿದೆ",
+
+  "tryAgain": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+
+  "serverError": "ಸರ್ವರ್ ದೋಷ",
+
+  "networkError": "ನೆಟ್‌ವರ್ಕ್ ದೋಷ",
+
+  "connectionFailed": "ಸಂಪರ್ಕ ವಿಫಲವಾಗಿದೆ",
+
+  "loadingData": "ಮಾಹಿತಿ ಲೋಡ್ ಆಗುತ್ತಿದೆ",
+
+  "pleaseWait": "ದಯವಿಟ್ಟು ಕಾಯಿರಿ",
+
+  "operationSuccess": "ಕಾರ್ಯ ಯಶಸ್ವಿಯಾಗಿದೆ",
+
+  "operationFailed": "ಕಾರ್ಯ ವಿಫಲವಾಗಿದೆ",
+
+  "confirmDelete": "ನೀವು ಅಳಿಸಲು ಖಚಿತವಾಗಿದ್ದೀರಾ?",
+
+  "yes": "ಹೌದು",
+
+  "no": "ಇಲ್ಲ",
+
+  "close": "ಮುಚ್ಚಿ",
+
+  "next": "ಮುಂದೆ",
+
+  "previous": "ಹಿಂದೆ",
+
+  "finish": "ಮುಗಿಸಿ"
+  ,
+
+  "welcomeBack": "ಮತ್ತೆ ಸ್ವಾಗತ",
+
+  "createAccount": "ಖಾತೆಯನ್ನು ರಚಿಸಿ",
+
+  "enterEmail": "ನಿಮ್ಮ ಇಮೇಲ್ ನಮೂದಿಸಿ",
+
+  "enterPassword": "ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಿ",
+
+  "enterName": "ನಿಮ್ಮ ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
+
+  "enterPhone": "ನಿಮ್ಮ ಫೋನ್ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ",
+
+  "enterAddress": "ನಿಮ್ಮ ವಿಳಾಸವನ್ನು ನಮೂದಿಸಿ",
+
+  "emailRequired": "ಇಮೇಲ್ ಅಗತ್ಯವಿದೆ",
+
+  "passwordRequired": "ಪಾಸ್‌ವರ್ಡ್ ಅಗತ್ಯವಿದೆ",
+
+  "nameRequired": "ಹೆಸರು ಅಗತ್ಯವಿದೆ",
+
+  "phoneRequired": "ಫೋನ್ ಸಂಖ್ಯೆ ಅಗತ್ಯವಿದೆ",
+
+  "addressRequired": "ವಿಳಾಸ ಅಗತ್ಯವಿದೆ",
+
+  "passwordMismatch": "ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ",
+
+  "passwordLength": "ಪಾಸ್‌ವರ್ಡ್ ಕನಿಷ್ಠ 6 ಅಕ್ಷರಗಳಿರಬೇಕು",
+
+  "invalidEmail": "ಅಮಾನ್ಯ ಇಮೇಲ್ ವಿಳಾಸ",
+
+  "invalidPhone": "ಅಮಾನ್ಯ ಫೋನ್ ಸಂಖ್ಯೆ",
+
+  "userNotFound": "ಬಳಕೆದಾರರು ಕಂಡುಬಂದಿಲ್ಲ",
+
+  "emailAlreadyExists": "ಈ ಇಮೇಲ್ ಈಗಾಗಲೇ ಬಳಸಲಾಗಿದೆ",
+
+  "registrationFailed": "ನೋಂದಣಿ ವಿಫಲವಾಗಿದೆ",
+
+  "loginFailed": "ಲಾಗಿನ್ ವಿಫಲವಾಗಿದೆ",
+
+  "logoutSuccess": "ಲಾಗ್ ಔಟ್ ಯಶಸ್ವಿಯಾಗಿದೆ",
+
+  "unauthorized": "ಅನುಮತಿ ಇಲ್ಲ",
+
+  "accessDenied": "ಪ್ರವೇಶ ನಿರಾಕರಿಸಲಾಗಿದೆ",
+
+  "sessionExpired": "ನಿಮ್ಮ ಸೆಷನ್ ಮುಗಿದಿದೆ. ಮತ್ತೆ ಲಾಗಿನ್ ಮಾಡಿ",
+
+  "uploadSuccess": "ಚಿತ್ರವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಅಪ್‌ಲೋಡ್ ಮಾಡಲಾಗಿದೆ",
+
+  "uploadFailed": "ಚಿತ್ರ ಅಪ್‌ಲೋಡ್ ವಿಫಲವಾಗಿದೆ",
+
+  "imageRequired": "ದಯವಿಟ್ಟು ಚಿತ್ರವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+
+  "cameraPermission": "ಕ್ಯಾಮೆರಾ ಅನುಮತಿ ಅಗತ್ಯವಿದೆ",
+
+  "cameraError": "ಕ್ಯಾಮೆರಾ ಪ್ರಾರಂಭಿಸುವಲ್ಲಿ ಸಮಸ್ಯೆ ಉಂಟಾಗಿದೆ",
+
+  "noObjectsFound": "ಯಾವುದೇ ವಸ್ತುಗಳು ಕಂಡುಬಂದಿಲ್ಲ",
+
+  "scanAgain": "ಮತ್ತೆ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ",
+
+  "invalidDonation": "ಅಮಾನ್ಯ ದಾನ",
+
+  "donationCreated": "ದಾನವನ್ನು ರಚಿಸಲಾಗಿದೆ",
+
+  "donationUpdated": "ದಾನವನ್ನು ನವೀಕರಿಸಲಾಗಿದೆ",
+
+  "donationDeleted": "ದಾನವನ್ನು ಅಳಿಸಲಾಗಿದೆ",
+
+  "donationAccepted": "ದಾನವನ್ನು ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+
+  "donationRejected": "ದಾನವನ್ನು ತಿರಸ್ಕರಿಸಲಾಗಿದೆ",
+
+  "pickupScheduledSuccess": "ಪಿಕಪ್ ಯಶಸ್ವಿಯಾಗಿ ನಿಗದಿಪಡಿಸಲಾಗಿದೆ",
+
+  "collectionCompleted": "ದಾನ ಸಂಗ್ರಹಣೆ ಪೂರ್ಣಗೊಂಡಿದೆ",
+
+  "deliveryCompleted": "ವಿತರಣೆ ಪೂರ್ಣಗೊಂಡಿದೆ",
+
+  "acknowledgementReceived": "ದೃಢೀಕರಣ ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+
+  "ngoRegistered": "NGO ನೋಂದಣಿ ಯಶಸ್ವಿಯಾಗಿದೆ",
+
+  "donorRegistered": "ದಾನಿ ನೋಂದಣಿ ಯಶಸ್ವಿಯಾಗಿದೆ",
+
+  "agentRegistered": "ವಿತರಣೆ ಏಜೆಂಟ್ ನೋಂದಣಿ ಯಶಸ್ವಿಯಾಗಿದೆ",
+
+  "demandAdded": "ಅಗತ್ಯವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಸೇರಿಸಲಾಗಿದೆ",
+
+  "demandUpdated": "ಅಗತ್ಯವನ್ನು ನವೀಕರಿಸಲಾಗಿದೆ",
+
+  "noMatchingNGO": "ಹೊಂದಾಣಿಕೆಯ NGO ಕಂಡುಬಂದಿಲ್ಲ",
+
+  "matchingInProgress": "NGO ಹೊಂದಾಣಿಕೆ ನಡೆಯುತ್ತಿದೆ",
+
+  "findingBestMatch": "ಉತ್ತಮ ಹೊಂದಾಣಿಕೆಯನ್ನು ಹುಡುಕಲಾಗುತ್ತಿದೆ",
+
+  "estimatedTime": "ಅಂದಾಜು ಸಮಯ",
+
+  "distance": "ದೂರ",
+
+  "km": "ಕಿ.ಮೀ",
+
+  "online": "ಆನ್‌ಲೈನ್",
+
+  "offline": "ಆಫ್‌ಲೈನ್",
+
+  "active": "ಸಕ್ರಿಯ",
+
+  "inactive": "ನಿಷ್ಕ್ರಿಯ",
+
+  "statusUpdated": "ಸ್ಥಿತಿ ಯಶಸ್ವಿಯಾಗಿ ನವೀಕರಿಸಲಾಗಿದೆ",
+
+  "notificationDeleted": "ಅಧಿಸೂಚನೆ ಅಳಿಸಲಾಗಿದೆ",
+
+  "allCaughtUp": "ಎಲ್ಲಾ ನವೀಕರಣಗಳನ್ನು ನೋಡಲಾಗಿದೆ",
+
+  "thankYou": "ಧನ್ಯವಾದಗಳು",
+
+  "makeDifference": "ಬದಲಾವಣೆಯನ್ನು ಸೃಷ್ಟಿಸಿ",
+
+  "joinCommunity": "ನಮ್ಮ ಸಮುದಾಯಕ್ಕೆ ಸೇರಿ",
+
+  "startDonating": "ದಾನ ಮಾಡಲು ಪ್ರಾರಂಭಿಸಿ",
+
+  "giveHope": "ಭರವಸೆ ನೀಡಿ",
+
+  "saveResources": "ಸಂಪನ್ಮೂಲಗಳನ್ನು ಉಳಿಸಿ",
+
+  "smartDonation": "ಸ್ಮಾರ್ಟ್ ದಾನ",
+
+  "futureOfGiving": "ದಾನದ ಭವಿಷ್ಯ",
+
+  "aiPowered": "AI ಆಧಾರಿತ",
+
+  "technologyForGood": "ಒಳ್ಳೆಯದಕ್ಕಾಗಿ ತಂತ್ರಜ್ಞಾನ",
+
+  "connectPeople": "ಜನರನ್ನು ಸಂಪರ್ಕಿಸಿ",
+
+  "togetherWeCanHelp": "ಒಟ್ಟಾಗಿ ನಾವು ಸಹಾಯ ಮಾಡಬಹುದು",
+
+  "end": "ಅಂತ್ಯ",
+  "donorSubtitle": "ನಿಮ್ಮ ದಾನಗಳನ್ನು ನಿರ್ವಹಿಸಿ ಮತ್ತು ಅಗತ್ಯವಿರುವವರಿಗೆ ಸಹಾಯ ಮಾಡಿ",
+  "geoNotSupported": "ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಸ್ಥಳ ಸೇವೆ ಲಭ್ಯವಿಲ್ಲ",
+
+"locationShared": "ಸ್ಥಳವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಹಂಚಲಾಗಿದೆ",
+
+"locationUpdateFailed": "ಸ್ಥಳವನ್ನು ನವೀಕರಿಸಲು ವಿಫಲವಾಗಿದೆ",
+
+"locationDenied": "ಸ್ಥಳ ಅನುಮತಿ ನಿರಾಕರಿಸಲಾಗಿದೆ",
+
+"refreshLocation": "ಸ್ಥಳವನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ",
+"loadingDonations":"ದಾನಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...",
+"ngoSubtitle": "ನಿಮ್ಮ NGO ಅಗತ್ಯಗಳನ್ನು ನಿರ್ವಹಿಸಿ ಮತ್ತು ದಾನಗಳನ್ನು ಪರಿಣಾಮಕಾರಿಯಾಗಿ ಸ್ವೀಕರಿಸಿ",
+"notAvailable": "ಲಭ್ಯವಿಲ್ಲ",
+"addDonationDemand": "ದಾನದ ಅಗತ್ಯವನ್ನು ಸೇರಿಸಿ",
+"yourDemands": "ನಿಮ್ಮ ಅಗತ್ಯಗಳು",
+"loadingDashboard":"ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ಲೋಡ್ ಆಗುತ್ತಿದೆ...",
+"totalDemands":"ಒಟ್ಟು ಅಗತ್ಯಗಳು",
+"pending":"ಬಾಕಿ ಇದೆ",
+"addNewDemand":"ಹೊಸ ಅಗತ್ಯವನ್ನು ಸೇರಿಸಿ",
+"high":"ಹೆಚ್ಚು",
+"medium":"ಮಧ್ಯಮ",
+"low":"ಕಡಿಮೆ",
+"saveDemand":"ಅಗತ್ಯವನ್ನು ಉಳಿಸಿ",
+"demandAddedSuccess":"ಅಗತ್ಯವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಸೇರಿಸಲಾಗಿದೆ",
+"demandSaveFailed":"ಅಗತ್ಯವನ್ನು ಉಳಿಸಲು ವಿಫಲವಾಗಿದೆ",
+"currentDemands":"ಪ್ರಸ್ತುತ ಅಗತ್ಯಗಳು",
+"noDemandsAvailable":"ಯಾವುದೇ ಅಗತ್ಯಗಳು ಲಭ್ಯವಿಲ್ಲ.",
+"item":"ವಸ್ತು",
+"priority":"ಆದ್ಯತೆ",
+"expiry":"ಅವಧಿ",
+
+  
+ 
+  
+  "selectDeliveryAgent": "ಡೆಲಿವರಿ ಏಜೆಂಟ್ ಆಯ್ಕೆಮಾಡಿ",
+
+  "selectDateTimeAgent": "ದಯವಿಟ್ಟು ದಿನಾಂಕ, ಸಮಯ ಮತ್ತು ಡೆಲಿವರಿ ಏಜೆಂಟ್ ಆಯ್ಕೆಮಾಡಿ.",
+
+  "pickupScheduleFailed": "ಪಿಕಪ್ ನಿಗದಿಪಡಿಸಲು ವಿಫಲವಾಗಿದೆ",
+  
+
+  
+  "acceptedNGO": "ಸ್ವೀಕರಿಸಿದ NGO",
+
+
+  "trackAgent": "ಏಜೆಂಟ್ ಅನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ",
+
+  "donationProgress": "ದಾನದ ಪ್ರಗತಿ",
+
+
+  "liveTracking": "ಲೈವ್ ಟ್ರ್ಯಾಕಿಂಗ್",
+  "currentStatus": "ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ",
+
+  "kmAway": "ಕಿ.ಮೀ ದೂರದಲ್ಲಿ",
+  "calculatingDistance": "ದೂರವನ್ನು ಲೆಕ್ಕಿಸಲಾಗುತ್ತಿದೆ",
+
+  "is": "ಇದೆ",
+  "away": "ದೂರದಲ್ಲಿ",
+
+  "donationCompletedSuccessfully": "ದಾನ ಯಶಸ್ವಿಯಾಗಿ ಪೂರ್ಣಗೊಂಡಿದೆ",
+
+  "donationTrackingEnabled": "ದಾನ ಟ್ರ್ಯಾಕಿಂಗ್ ಸಕ್ರಿಯವಾಗಿದೆ",
+
+  "deleteDonation": "ಈ ದಾನವನ್ನು ಅಳಿಸಲು ನೀವು ಖಚಿತವಾಗಿದ್ದೀರಾ?",
+  
+  "unableDeleteDonation": "ದಾನವನ್ನು ಅಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ",
+  
+  "startDonation": "ದೇಣಿಗೆ ಪ್ರಾರಂಭಿಸಿ",
+  "joinNGO": "NGO ಆಗಿ ಸೇರಿ",
+
+  "importantFeatures": "ಪ್ರಮುಖ ವೈಶಿಷ್ಟ್ಯಗಳು",
+
+  
+  "aiScannerDesc": "AI ಬಳಸಿ ದೇಣಿಗೆ ವಸ್ತುಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಗುರುತಿಸಿ ಪಟ್ಟಿ ಸಿದ್ಧಪಡಿಸುತ್ತದೆ.",
+
+  
+  "smartMatchingDesc": "ಅವಶ್ಯಕತೆ ಮತ್ತು ಸ್ಥಳದ ಆಧಾರದ ಮೇಲೆ ದೇಣಿಗೆಗಳನ್ನು ಸೂಕ್ತ NGO ಗಳಿಗೆ ಹೊಂದಿಸುತ್ತದೆ.",
+
+  "pickupTracking": "ಪಿಕಪ್ ಟ್ರ್ಯಾಕಿಂಗ್",
+  "pickupTrackingDesc": "ದೇಣಿಗೆಯ ಪಿಕಪ್ ಮತ್ತು ವಿತರಣೆಯನ್ನು ನೇರವಾಗಿ ಟ್ರ್ಯಾಕ್ ಮಾಡಿ.",
+
+  "ngoNetwork": "NGO ನೆಟ್‌ವರ್ಕ್",
+  "ngoNetworkDesc": "ವಿಶ್ವಾಸಾರ್ಹ NGO ಗಳೊಂದಿಗೆ ಸಂಪರ್ಕಿಸಿ ಮತ್ತು ದೇಣಿಗೆ ಸರಿಯಾದವರಿಗೆ ತಲುಪುವಂತೆ ಮಾಡಿ.",
+
+  "howWorks": "ಇದು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ",
+
+  "step1Title": "ನಿಮ್ಮ ದೇಣಿಗೆಯನ್ನು ನೋಂದಾಯಿಸಿ",
+  "step1Desc": "ನಿಮ್ಮ ದೇಣಿಗೆಯ ಫೋಟೋವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ ಅಥವಾ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ. AI ವಸ್ತುಗಳನ್ನು ಗುರುತಿಸಿ ಪಟ್ಟಿಯನ್ನು ಸಿದ್ಧಪಡಿಸುತ್ತದೆ.",
+
+  "step2Title": "AI ದೇಣಿಗೆಯನ್ನು ಹೊಂದಿಸುತ್ತದೆ",
+  "step2Desc": "AI ನಿಮ್ಮ ದೇಣಿಗೆಯನ್ನು NGO ಗಳ ಅಗತ್ಯತೆ, ಸ್ಥಳ ಮತ್ತು ಆದ್ಯತೆಯ ಆಧಾರದ ಮೇಲೆ ಹೊಂದಿಸುತ್ತದೆ.",
+
+  "step3Title": "ಪಿಕಪ್ ಮತ್ತು ವಿತರಣೆ",
+  "step3Desc": "ವಿತರಣಾ ಪ್ರತಿನಿಧಿ ನಿಮ್ಮ ದೇಣಿಗೆಯನ್ನು ಸಂಗ್ರಹಿಸಿ ಆಯ್ಕೆ ಮಾಡಿದ NGO ಗೆ ಸುರಕ್ಷಿತವಾಗಿ ತಲುಪಿಸುತ್ತಾನೆ. ಸಂಪೂರ್ಣ ಪ್ರಕ್ರಿಯೆಯನ್ನು ನೇರವಾಗಿ ಟ್ರ್ಯಾಕ್ ಮಾಡಬಹುದು.",
+
+  "ctaTitle": "ಇಂದೇ ಬದಲಾವಣೆಗೆ ಕೈಜೋಡಿಸಿ",
+  "ctaDescription": "AI ಸಹಾಯದಿಂದ ನಿಮ್ಮ ಉಪಯುಕ್ತ ವಸ್ತುಗಳನ್ನು ದಾನ ಮಾಡಿ ಮತ್ತು ಅಗತ್ಯವಿರುವವರಿಗೆ ನೆರವಾಗಿರಿ.",
+
+  "donateNow": "ಈಗಲೇ ದೇಣಿಗೆ ನೀಡಿ",
+  
+  "newDonationAvailable": "ಹೊಸ ದಾನ ಲಭ್ಯವಿದೆ: {{item}}. ಅಗತ್ಯ ಪ್ರಮಾಣ: {{quantity}}. ಆದ್ಯತೆ: {{priority}}.",
+
+  
+
+  "ngoDonationAccepted": "{{item}} ದಾನವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಸ್ವೀಕರಿಸಲಾಗಿದೆ.",
+
+  "packagingNotification": "ದಯವಿಟ್ಟು ನಿಮ್ಮ {{item}} ಅನ್ನು ಪಿಕಪ್‌ಗೆ ಸಿದ್ಧವಾಗಿಡಿ.",
+
+  "pickupScheduledMessage": "{{pickup_date}} ರಂದು {{pickup_time}}ಕ್ಕೆ ಪಿಕಪ್ ನಿಗದಿಪಡಿಸಲಾಗಿದೆ.",
+
+  "donationCollected": "ನಿಮ್ಮ ದಾನವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಸಂಗ್ರಹಿಸಲಾಗಿದೆ.",
+
+  "donationDelivered": "ನಿಮ್ಮ ದಾನವನ್ನು ಯಶಸ್ವಿಯಾಗಿ NGOಗೆ ತಲುಪಿಸಲಾಗಿದೆ.",
+
+  "donationCompleted": "ನಿಮ್ಮ ದಾನ ಪ್ರಕ್ರಿಯೆ ಯಶಸ್ವಿಯಾಗಿ ಪೂರ್ಣಗೊಂಡಿದೆ.",
+  
+  
+  
+  "read": "ಓದಲಾಗಿದೆ",
+  "markRead": "ಓದಲಾಗಿದೆ ಎಂದು ಗುರುತಿಸಿ",
+  
+
+  "donationAcceptedNGO": "{{item}} ಗಾಗಿ ದೇಣಿಗೆ ವಿನಂತಿಯನ್ನು ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+  "deliveryDashboard": "ವಿತರಣಾ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+"deliveryAgentLogin": "ಡೆಲಿವರಿ ಏಜೆಂಟ್ ಲಾಗಿನ್",
+"agent": "ಏಜೆಂಟ್",
+"back": "ಹಿಂದೆ",
+
+  "donorPortal": "ದಾನಿದಾರರ ಪೋರ್ಟಲ್",
+  "aiDonationSystem": "AI ದೇಣಿಗೆ ನಿರ್ವಹಣಾ ವ್ಯವಸ್ಥೆ",
+  "aiDonationScanner": "AI ದೇಣಿಗೆ ಸ್ಕ್ಯಾನರ್",
+
+  "noFileChosen": "ಯಾವುದೇ ಫೈಲ್ ಆಯ್ಕೆ ಮಾಡಿಲ್ಲ",
+
+  "startCamera": "ಕ್ಯಾಮೆರಾ ಪ್ರಾರಂಭಿಸಿ",
+
+  "detectDonation": "ದೇಣಿಗೆಯನ್ನು ಗುರುತಿಸಿ",
+
+  "detectionResults": "ಗುರುತಿಸಿದ ಫಲಿತಾಂಶಗಳು",
+
+  "noItemsDetected": "ಯಾವುದೇ ವಸ್ತುಗಳು ಪತ್ತೆಯಾಗಿಲ್ಲ",
+
+  "ourImpact": "ನಮ್ಮ ಪರಿಣಾಮ",
+
+  "donationItemsProcessed": "ಪ್ರಕ್ರಿಯೆಗೊಳಿಸಿದ ದೇಣಿಗೆ ವಸ್ತುಗಳು",
+
+  "verifiedNGOPartners": "ಪರಿಶೀಲಿತ NGO ಪಾಲುದಾರರು",
+
+  "aiDetectionAccuracy": "AI ಗುರುತಿಸುವಿಕೆಯ ನಿಖರತೆ",
+  
+  "unknownItem": "ಅಪರಿಚಿತ ವಸ್ತು",
+  "aiDetectionFailed": "AI ಗುರುತಿಸುವಿಕೆ ವಿಫಲವಾಗಿದೆ",
+  "capture": "ಸೆರೆಹಿಡಿಯಿರಿ",
+  "stop": "ನಿಲ್ಲಿಸಿ",
+  
+  "detecting": "ಗುರುತಿಸಲಾಗುತ್ತಿದೆ...",
+  
+  "capturedImage": "ಸೆರೆಹಿಡಿದ ಚಿತ್ರ",
+  
+  
+  "cannotDonate": "ದೇಣಿಗೆ ನೀಡಲು ಸಾಧ್ಯವಿಲ್ಲ",
+  
+  "personCannotDonate": "ವ್ಯಕ್ತಿಯನ್ನು ದಾನ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ",
+  
+  "ngoSelectedSuccessfully": "🎉 NGO ಯಶಸ್ವಿಯಾಗಿ ಆಯ್ಕೆಯಾಗಿದೆ!",
+
+  
+  "cannotDonateItem": "{{item}} ಅನ್ನು ದಾನ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ",
+  
+"pleaseLoginAgain": "ದಯವಿಟ್ಟು ಮತ್ತೆ ಲಾಗಿನ್ ಮಾಡಿ.",
+
+"selectNGOMessage": "ದಯವಿಟ್ಟು ಒಂದು NGO ಆಯ್ಕೆಮಾಡಿ.",
+"donationFailed": "ದೇಣಿಗೆ ಸಲ್ಲಿಸಲು ವಿಫಲವಾಗಿದೆ.",
+
+"ngoSelectionFailed": "NGO ಆಯ್ಕೆ ವಿಫಲವಾಗಿದೆ.",
+"saving": "ಉಳಿಸಲಾಗುತ್ತಿದೆ...",
+
+"noInstructionsAvailable": "ಸೂಚನೆಗಳು ಲಭ್ಯವಿಲ್ಲ.",
+"noNGONeedsItem": "ಪ್ರಸ್ತುತ ಯಾವುದೇ NGOಗೆ ಈ ವಸ್ತು ಅಗತ್ಯವಿಲ್ಲ.",
+
+"locationUnavailable": "ಸ್ಥಳ ಮಾಹಿತಿ ಲಭ್ಯವಿಲ್ಲ",
+"selected": "ಆಯ್ಕೆ ಮಾಡಲಾಗಿದೆ",
+"donateToThisNGO": "ಈ NGOಗೆ ದೇಣಿಗೆ ನೀಡಿ",
+"whyRecommended": "ಏಕೆ ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ?",
+
+"fair": "ಸಾಧಾರಣ",
+"poor": "ಕೆಟ್ಟದು",
+
+"expiryDate": "ಅವಧಿ ಮುಗಿಯುವ ದಿನಾಂಕ",
+
+"incomingDonations": "ಬರುವ ದೇಣಿಗೆಗಳು",
+
+"accept": "ಸ್ವೀಕರಿಸಿ",
+"pickup": "ಪಿಕಪ್",
+"packaging": "ಪ್ಯಾಕೇಜಿಂಗ್",
+"aiMatch": "AI ಹೊಂದಾಣಿಕೆ",
+"pickupDetails": "ಪಿಕಪ್ ವಿವರಗಳು",
+
+"donorDetails": "ದಾನಿದಾರರ ವಿವರಗಳು",
+
+"collect": "ಸಂಗ್ರಹಿಸಿ",
+"deliver": "ತಲುಪಿಸಿ",
+"acknowledge": "ದೃಢೀಕರಿಸಿ",
+"choosePortal": "ನಿಮ್ಮ ಪೋರ್ಟಲ್ ಆಯ್ಕೆಮಾಡಿ",
+
+
+"donorPortalDesc": "ಅಗತ್ಯವಿರುವವರಿಗೆ ವಸ್ತುಗಳನ್ನು ದಾನ ಮಾಡಿ.",
+
+"ngoPortal": "ಎನ್‌ಜಿಒ",
+"ngoPortalDesc": "ಅಗತ್ಯಗಳನ್ನು ನಿರ್ವಹಿಸಿ ಮತ್ತು ದೇಣಿಗೆಗಳನ್ನು ಸ್ವೀಕರಿಸಿ.",
+
+
+"deliveryAgentDesc": "ದೇಣಿಗೆಗಳನ್ನು ಸಂಗ್ರಹಿಸಿ ಮತ್ತು ತಲುಪಿಸಿ.",
+
+
+"adminPortalDesc": "ಸಂಪೂರ್ಣ ವ್ಯವಸ್ಥೆಯನ್ನು ನಿರ್ವಹಿಸಿ.",
+
+  "exactItemMatch": "ನಿಖರವಾದ ವಸ್ತು ಹೊಂದಾಣಿಕೆ",
+  "strongSemanticSimilarity": "ಬಲವಾದ ಅರ್ಥ ಸಂಬಂಧ ({{score}}%)",
+  "partialQuantityAvailable": "ಭಾಗಶಃ ಪ್ರಮಾಣ ಲಭ್ಯವಿದೆ",
+  "highPriorityNGO": "ಹೆಚ್ಚಿನ ಆದ್ಯತೆಯ NGO",
+  "nearbyNGO": "ಹತ್ತಿರದ NGO ({{distance}} ಕಿ.ಮೀ)",
+  
+  "matchedNGOs": "ಹೊಂದಾಣಿಕೆಯಾದ NGOಗಳು",
+  
+  "reasons": "ಕಾರಣಗಳು",
+  "markCollected": "ಸಂಗ್ರಹಿಸಲಾಗಿದೆ ಎಂದು ಗುರುತಿಸಿ",
+  
+ 
+  "assignedDonations": "ನಿಯೋಜಿಸಲಾದ ದೇಣಿಗೆಗಳು",
+
+  "ngoDetails": "NGO ವಿವರಗಳು",
+  "phoneNumber": "ಫೋನ್ ಸಂಖ್ಯೆ",
+  "donorDistance": "ದಾನಿಯ ದೂರ",
+  "ngoDistance": "NGO ದೂರ",
+  "navigateDonor": "ದಾನಿಯ ಸ್ಥಳಕ್ಕೆ ಹೋಗಿ",
+  "navigateNGO": "NGO ಸ್ಥಳಕ್ಕೆ ಹೋಗಿ",
+  "collectDonation": "ದೇಣಿಗೆ ಸಂಗ್ರಹಿಸಿ",
+  "deliverDonation": "ದೇಣಿಗೆ ತಲುಪಿಸಿ",
+  
+  "waitingAcknowledgement": "ಅಂಗೀಕಾರಕ್ಕಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ",
+  "agentAvailable": "ಏಜೆಂಟ್ ಲಭ್ಯವಿದ್ದಾರೆ",
+  
+ 
+  "confirmDeleteDonation": "ನೀವು ಈ ದಾನವನ್ನು ಅಳಿಸಲು ಬಯಸುವಿರಾ?"
+  
+}
+
+  
+ 
+
+  
+
+
+
+
+
+
+
+
+
+
+  

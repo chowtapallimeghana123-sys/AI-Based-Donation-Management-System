@@ -1,0 +1,26 @@
+train: ../images/train
+val: ../images/val
+nc: 22
+names:
+- JacketOff
+- JacketOn
+- handphone
+- joystick
+- laptop
+- mouse
+- bed
+- bookshelf
+- chair
+- couch
+- table
+- book
+- plate
+- undefined
+- Apple
+- Banana
+- Bottle
+- Cup
+- Fork
+- Glass
+- Knife
+- Spoon

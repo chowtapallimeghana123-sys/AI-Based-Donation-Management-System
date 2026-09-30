@@ -1,0 +1,874 @@
+{
+  "appName": "डोनेट AI",
+
+  "home": "होम",
+  "about": "हमारे बारे में",
+  "features": "विशेषताएं",
+  "contact": "संपर्क करें",
+
+  "login": "लॉगिन",
+  "register": "रजिस्टर",
+  "logout": "लॉग आउट",
+
+  "donor": "दाता",
+  "ngo": "गैर सरकारी संगठन",
+  "deliveryAgent": "डिलीवरी एजेंट",
+  "admin": "व्यवस्थापक",
+
+  "dashboard": "डैशबोर्ड",
+  "profile": "प्रोफाइल",
+  "settings": "सेटिंग्स",
+
+  "welcome": "स्वागत है",
+  "welcomeMessage": "AI आधारित दान प्रबंधन प्रणाली में आपका स्वागत है",
+
+  "heroTitle": "AI के साथ दान को आसान और प्रभावी तरीके से प्रबंधित करें",
+
+  "heroDescription": "कृत्रिम बुद्धिमत्ता का उपयोग करके वस्तुओं की पहचान करें और सही संस्थाओं तक पहुंचाएं",
+
+  "getStarted": "शुरू करें",
+  "learnMore": "और जानें",
+
+  "howItWorks": "यह कैसे काम करता है",
+
+  "step1": "दान को स्कैन करें",
+  "step1Description": "AI कैमरा के माध्यम से वस्तुओं की पहचान करता है",
+
+  "step2": "सही संस्था खोजें",
+  "step2Description": "AI आवश्यकताओं के आधार पर NGO का मिलान करता है",
+
+  "step3": "पिकअप और डिलीवरी",
+  "step3Description": "डिलीवरी एजेंट दान को सुरक्षित रूप से पहुंचाते हैं",
+
+  "aboutTitle": "हमारे बारे में",
+
+  "aboutDescription": "Donate AI एक आधुनिक दान प्रबंधन प्लेटफॉर्म है जो AI तकनीक का उपयोग करके दाताओं, NGO और डिलीवरी एजेंटों को जोड़ता है।",
+
+  "featuresTitle": "मुख्य विशेषताएं",
+
+  "aiDetection": "AI वस्तु पहचान",
+
+  "aiDetectionDescription": "AI कैमरा के माध्यम से दान की वस्तुओं को स्वचालित रूप से पहचानता है",
+
+  "smartMatching": "स्मार्ट मिलान",
+
+  "smartMatchingDescription": "दान को सही NGO की आवश्यकताओं के साथ मिलाता है",
+
+  "pickupScheduling": "पिकअप शेड्यूलिंग",
+
+  "pickupSchedulingDescription": "दान संग्रह के लिए आसान समय प्रबंधन",
+
+  "tracking": "लाइव ट्रैकिंग",
+
+  "trackingDescription": "डिलीवरी प्रक्रिया को वास्तविक समय में ट्रैक करें",
+
+  "notifications": "सूचनाएं",
+
+  "notificationsDescription": "हर चरण पर तुरंत जानकारी प्राप्त करें",
+
+  "secure": "सुरक्षित",
+
+  "secureDescription": "आपका डेटा सुरक्षित रूप से प्रबंधित किया जाता है",
+
+  "contactTitle": "हमसे संपर्क करें",
+
+  "contactDescription": "अपने प्रश्न और सुझाव हमारे साथ साझा करें",
+
+  "name": "नाम",
+
+  "email": "ईमेल",
+
+  "phone": "फोन नंबर",
+
+  "message": "संदेश",
+
+  "submit": "सबमिट करें",
+
+  "send": "भेजें",
+
+  "success": "सफलता",
+
+  "error": "त्रुटि",
+
+  "loading": "लोड हो रहा है",
+
+  "requiredField": "यह फ़ील्ड आवश्यक है",
+
+  "loginTitle": "अपने खाते में लॉगिन करें",
+
+  "registerTitle": "नया खाता बनाएं",
+
+  "fullName": "पूरा नाम",
+
+  "password": "पासवर्ड",
+
+  "confirmPassword": "पासवर्ड की पुष्टि करें",
+
+  "alreadyHaveAccount": "क्या आपके पास पहले से खाता है?",
+
+  "dontHaveAccount": "खाता नहीं है?",
+
+  "loginSuccess": "लॉगिन सफल रहा",
+
+  "registerSuccess": "रजिस्ट्रेशन सफल रहा",
+
+  "invalidCredentials": "गलत ईमेल या पासवर्ड",
+
+  "chooseRole": "अपनी भूमिका चुनें",
+
+  "donorRegistration": "दाता पंजीकरण",
+
+  "ngoRegistration": "NGO पंजीकरण",
+
+  "agentRegistration": "डिलीवरी एजेंट पंजीकरण"
+  ,
+
+  "donorDashboard": "दाता डैशबोर्ड",
+
+  "ngoDashboard": "NGO डैशबोर्ड",
+
+  "agentDashboard": "डिलीवरी एजेंट डैशबोर्ड",
+
+  "adminDashboard": "व्यवस्थापक डैशबोर्ड",
+
+  "myDonations": "मेरे दान",
+
+  "allDonations": "सभी दान",
+
+  "createDonation": "दान बनाएं",
+
+  "donationDetails": "दान विवरण",
+
+  "donationHistory": "दान इतिहास",
+
+  "itemName": "वस्तु का नाम",
+
+  "quantity": "मात्रा",
+
+  "condition": "स्थिति",
+
+  "good": "अच्छी",
+
+  "used": "उपयोग किया हुआ",
+
+  "new": "नया",
+
+  "uploadImage": "चित्र अपलोड करें",
+
+  "captureImage": "चित्र लें",
+
+  "scan": "स्कैन",
+
+  "aiScanner": "AI स्कैनर",
+
+  "scanDonation": "दान स्कैन करें",
+
+  "detectingObjects": "वस्तुओं की पहचान की जा रही है...",
+
+  "objectsDetected": "पहचानी गई वस्तुएं",
+
+  "confidence": "विश्वास स्तर",
+
+  "aiConfidence": "AI विश्वास स्तर",
+
+  "addToCart": "कार्ट में जोड़ें",
+
+  "removeFromCart": "कार्ट से हटाएं",
+
+  "donationCart": "दान कार्ट",
+
+  "emptyCart": "कार्ट खाली है",
+
+  "donateItems": "वस्तुएं दान करें",
+
+  "donationSubmitted": "दान सफलतापूर्वक जमा किया गया",
+
+  "status": "स्थिति",
+
+  "submitted": "जमा किया गया",
+
+  "matched": "मिलान किया गया",
+
+  "packagingNotified": "पैकेजिंग सूचना भेजी गई",
+
+  "pickupScheduled": "पिकअप निर्धारित किया गया",
+
+  "collected": "एकत्र किया गया",
+
+  "delivered": "पहुंचाया गया",
+
+  "acknowledged": "स्वीकृत किया गया",
+
+  "schedulePickup": "पिकअप शेड्यूल करें",
+
+  "pickupDate": "पिकअप तारीख",
+
+  "pickupTime": "पिकअप समय",
+
+  "confirmPickup": "पिकअप की पुष्टि करें",
+
+  "matchedNGO": "मिलान किया गया NGO",
+
+  "recommendedNGOs": "अनुशंसित NGO",
+
+  "matchScore": "मिलान स्कोर",
+
+  "matchReason": "मिलान का कारण",
+
+  "ngoName": "NGO का नाम",
+
+  "ngoAddress": "NGO का पता",
+
+  "ngoDemand": "NGO की आवश्यकताएं",
+
+  "addDemand": "आवश्यकता जोड़ें",
+
+  "viewDemand": "आवश्यकताएं देखें",
+
+  "demandItem": "आवश्यक वस्तु",
+
+  "demandQuantity": "आवश्यक मात्रा",
+
+  "noDonations": "कोई दान उपलब्ध नहीं है",
+
+  "acceptDonation": "दान स्वीकार करें",
+
+  "rejectDonation": "दान अस्वीकार करें",
+
+  "accepted": "स्वीकार किया गया",
+
+  "rejected": "अस्वीकार किया गया",
+
+  "packagingChecklist": "पैकेजिंग चेकलिस्ट",
+
+  "checkPackaging": "पैकेजिंग जांचें",
+
+  "packageReady": "पैकेज तैयार है",
+
+  "delivery": "डिलीवरी",
+
+  "deliveryStatus": "डिलीवरी स्थिति",
+
+  "available": "उपलब्ध",
+
+  "unavailable": "अनुपलब्ध",
+
+  "agentName": "एजेंट का नाम",
+
+  "agentPhone": "एजेंट फोन",
+
+  "assignAgent": "एजेंट नियुक्त करें",
+
+  "liveLocation": "लाइव स्थान",
+
+  "trackDelivery": "डिलीवरी ट्रैक करें",
+
+  "locationPermission": "स्थान अनुमति आवश्यक है",
+
+  "notificationsTitle": "सूचनाएं",
+
+  "noNotifications": "कोई सूचना नहीं है",
+
+  "markAsRead": "पढ़ा हुआ चिह्नित करें",
+
+  "deleteNotification": "सूचना हटाएं",
+
+  "date": "तारीख",
+
+  "time": "समय",
+
+  "save": "सहेजें",
+
+  "update": "अपडेट करें",
+
+  "delete": "हटाएं",
+
+  "cancel": "रद्द करें",
+
+  "search": "खोजें",
+
+  "filter": "फ़िल्टर",
+
+  "refresh": "रिफ्रेश",
+
+  "noData": "कोई डेटा उपलब्ध नहीं है"
+  ,
+
+  "adminPanel": "व्यवस्थापक पैनल",
+
+  "manageUsers": "उपयोगकर्ता प्रबंधन",
+
+  "manageDonors": "दाता प्रबंधन",
+
+  "manageNGOs": "NGO प्रबंधन",
+
+  "manageAgents": "डिलीवरी एजेंट प्रबंधन",
+
+  "users": "उपयोगकर्ता",
+
+  "donors": "दाता",
+
+  "ngos": "NGO",
+
+  "agents": "एजेंट",
+
+  "totalUsers": "कुल उपयोगकर्ता",
+
+  "totalDonors": "कुल दाता",
+
+  "totalNGOs": "कुल NGO",
+
+  "totalAgents": "कुल एजेंट",
+
+  "totalDonations": "कुल दान",
+
+  "analytics": "विश्लेषण",
+
+  "reports": "रिपोर्ट",
+
+  "donationAnalytics": "दान विश्लेषण",
+
+  "userAnalytics": "उपयोगकर्ता विश्लेषण",
+
+  "monthlyDonations": "मासिक दान",
+
+  "completedDonations": "पूर्ण किए गए दान",
+
+  "pendingDonations": "लंबित दान",
+
+  "export": "निर्यात",
+
+  "exportCSV": "CSV निर्यात करें",
+
+  "viewDetails": "विवरण देखें",
+
+  "actions": "कार्य",
+
+  "edit": "संपादित करें",
+
+  "createdAt": "बनाने की तारीख",
+
+  "updatedAt": "अपडेट की तारीख",
+
+  "account": "खाता",
+
+  "changePassword": "पासवर्ड बदलें",
+
+  "currentPassword": "वर्तमान पासवर्ड",
+
+  "newPassword": "नया पासवर्ड",
+
+  "saveChanges": "परिवर्तन सहेजें",
+
+  "passwordChanged": "पासवर्ड सफलतापूर्वक बदला गया",
+
+  "profileUpdated": "प्रोफाइल सफलतापूर्वक अपडेट किया गया",
+
+  "address": "पता",
+
+  "city": "शहर",
+
+  "state": "राज्य",
+
+  "country": "देश",
+
+  "latitude": "अक्षांश",
+
+  "longitude": "देशांतर",
+
+  "selectLanguage": "भाषा चुनें",
+
+  "english": "अंग्रेजी",
+
+  "telugu": "तेलुगु",
+
+  "tamil": "तमिल",
+
+  "kannada": "कन्नड़",
+
+  "hindi": "हिंदी",
+
+  "languageChanged": "भाषा बदल दी गई है",
+
+  "homePage": "होम पेज",
+
+  "whyChooseUs": "हमें क्यों चुनें",
+
+  "community": "समुदाय",
+
+  "helpPeople": "लोगों की मदद करें",
+
+  "foodDonation": "भोजन दान",
+
+  "clothesDonation": "कपड़े दान",
+
+  "bookDonation": "पुस्तक दान",
+
+  "electronicsDonation": "इलेक्ट्रॉनिक वस्तु दान",
+
+  "donationTypes": "दान के प्रकार",
+
+  "recentDonations": "हाल के दान",
+
+  "recentActivity": "हाल की गतिविधियां",
+
+  "viewAll": "सभी देखें",
+
+  "learn": "सीखें",
+
+  "support": "सहायता",
+
+  "helpCenter": "सहायता केंद्र",
+
+  "faq": "अक्सर पूछे जाने वाले प्रश्न",
+
+  "privacyPolicy": "गोपनीयता नीति",
+
+  "termsConditions": "नियम और शर्तें",
+
+  "copyright": "© 2026 Donate AI. सभी अधिकार सुरक्षित हैं।",
+
+  "footerDescription": "AI तकनीक के माध्यम से समाज की सहायता करने वाला स्मार्ट दान प्लेटफॉर्म",
+
+  "somethingWentWrong": "कुछ गलत हो गया",
+
+  "tryAgain": "फिर से प्रयास करें",
+
+  "serverError": "सर्वर त्रुटि",
+
+  "networkError": "नेटवर्क त्रुटि",
+
+  "connectionFailed": "कनेक्शन विफल रहा",
+
+  "loadingData": "डेटा लोड हो रहा है",
+
+  "pleaseWait": "कृपया प्रतीक्षा करें",
+
+  "operationSuccess": "कार्य सफल रहा",
+
+  "operationFailed": "कार्य विफल रहा",
+
+  "confirmDelete": "क्या आप इसे हटाना चाहते हैं?",
+
+  "yes": "हाँ",
+
+  "no": "नहीं",
+
+  "close": "बंद करें",
+
+  "next": "अगला",
+
+  "previous": "पिछला",
+
+  "finish": "समाप्त करें"
+  ,
+
+  "welcomeBack": "वापसी पर स्वागत है",
+
+  "createAccount": "खाता बनाएं",
+
+  "enterEmail": "अपना ईमेल दर्ज करें",
+
+  "enterPassword": "अपना पासवर्ड दर्ज करें",
+
+  "enterName": "अपना नाम दर्ज करें",
+
+  "enterPhone": "अपना फोन नंबर दर्ज करें",
+
+  "enterAddress": "अपना पता दर्ज करें",
+
+  "emailRequired": "ईमेल आवश्यक है",
+
+  "passwordRequired": "पासवर्ड आवश्यक है",
+
+  "nameRequired": "नाम आवश्यक है",
+
+  "phoneRequired": "फोन नंबर आवश्यक है",
+
+  "addressRequired": "पता आवश्यक है",
+
+  "passwordMismatch": "पासवर्ड मेल नहीं खाते",
+
+  "passwordLength": "पासवर्ड कम से कम 6 अक्षरों का होना चाहिए",
+
+  "invalidEmail": "अमान्य ईमेल पता",
+
+  "invalidPhone": "अमान्य फोन नंबर",
+
+  "userNotFound": "उपयोगकर्ता नहीं मिला",
+
+  "emailAlreadyExists": "यह ईमेल पहले से उपयोग में है",
+
+  "registrationFailed": "पंजीकरण विफल रहा",
+
+  "loginFailed": "लॉगिन विफल रहा",
+
+  "logoutSuccess": "लॉग आउट सफल रहा",
+
+  "unauthorized": "अनुमति नहीं है",
+
+  "accessDenied": "प्रवेश अस्वीकृत है",
+
+  "sessionExpired": "आपका सत्र समाप्त हो गया है। फिर से लॉगिन करें",
+
+  "uploadSuccess": "चित्र सफलतापूर्वक अपलोड किया गया",
+
+  "uploadFailed": "चित्र अपलोड विफल रहा",
+
+  "imageRequired": "कृपया चित्र चुनें",
+
+  "cameraPermission": "कैमरा अनुमति आवश्यक है",
+
+  "cameraError": "कैमरा शुरू करने में समस्या हुई",
+
+  "noObjectsFound": "कोई वस्तु नहीं मिली",
+
+  "scanAgain": "फिर से स्कैन करें",
+
+  "invalidDonation": "अमान्य दान",
+
+  "donationCreated": "दान बनाया गया",
+
+  "donationUpdated": "दान अपडेट किया गया",
+
+  "donationDeleted": "दान हटाया गया",
+
+  "donationAccepted": "दान स्वीकार किया गया",
+
+  "donationRejected": "दान अस्वीकार किया गया",
+
+  "pickupScheduledSuccess": "पिकअप सफलतापूर्वक निर्धारित किया गया",
+
+  "collectionCompleted": "दान संग्रह पूरा हुआ",
+
+  "deliveryCompleted": "डिलीवरी पूरी हुई",
+
+  "acknowledgementReceived": "पुष्टि प्राप्त हुई",
+
+  "ngoRegistered": "NGO पंजीकरण सफल रहा",
+
+  "donorRegistered": "दाता पंजीकरण सफल रहा",
+
+  "agentRegistered": "डिलीवरी एजेंट पंजीकरण सफल रहा",
+
+  "demandAdded": "आवश्यकता सफलतापूर्वक जोड़ी गई",
+
+  "demandUpdated": "आवश्यकता अपडेट की गई",
+
+  "noMatchingNGO": "कोई मिलान वाला NGO नहीं मिला",
+
+  "matchingInProgress": "NGO मिलान प्रक्रिया चल रही है",
+
+  "findingBestMatch": "सर्वश्रेष्ठ मिलान खोजा जा रहा है",
+
+  "estimatedTime": "अनुमानित समय",
+
+  "distance": "दूरी",
+
+  "km": "किमी",
+
+  "online": "ऑनलाइन",
+
+  "offline": "ऑफलाइन",
+
+  "active": "सक्रिय",
+
+  "inactive": "निष्क्रिय",
+
+  "statusUpdated": "स्थिति सफलतापूर्वक अपडेट की गई",
+
+  "notificationDeleted": "सूचना हटा दी गई",
+
+  "allCaughtUp": "आपने सभी अपडेट देख लिए हैं",
+
+  "thankYou": "धन्यवाद",
+
+  "makeDifference": "बदलाव लाएं",
+
+  "joinCommunity": "हमारे समुदाय से जुड़ें",
+
+  "startDonating": "दान करना शुरू करें",
+
+  "giveHope": "उम्मीद दें",
+
+  "saveResources": "संसाधनों को बचाएं",
+
+  "smartDonation": "स्मार्ट दान",
+
+  "futureOfGiving": "दान का भविष्य",
+
+  "aiPowered": "AI द्वारा संचालित",
+
+  "technologyForGood": "अच्छाई के लिए तकनीक",
+
+  "connectPeople": "लोगों को जोड़ें",
+
+  "togetherWeCanHelp": "मिलकर हम मदद कर सकते हैं",
+
+  "end": "समाप्त",
+  "donorSubtitle": "अपने दानों को प्रबंधित करें और जरूरतमंद लोगों की मदद करें",
+  "geoNotSupported": "आपके ब्राउज़र में लोकेशन सुविधा उपलब्ध नहीं है",
+
+"locationShared": "लोकेशन सफलतापूर्वक साझा की गई",
+
+"locationUpdateFailed": "लोकेशन अपडेट करने में विफल",
+
+"locationDenied": "लोकेशन अनुमति अस्वीकार की गई",
+
+"refreshLocation": "लोकेशन रिफ्रेश करें",
+"loadingDonations":"दान लोड हो रहे हैं...",
+"ngoSubtitle": "अपने NGO की आवश्यकताओं को प्रबंधित करें और दान कुशलतापूर्वक प्राप्त करें",
+"notAvailable": "उपलब्ध नहीं है",
+"addDonationDemand": "दान की आवश्यकता जोड़ें",
+"yourDemands": "आपकी आवश्यकताएं",
+"loadingDashboard":"डैशबोर्ड लोड हो रहा है...",
+"totalDemands":"कुल आवश्यकताएं",
+"pending":"लंबित",
+"addNewDemand":"नई आवश्यकता जोड़ें",
+"high":"उच्च",
+"medium":"मध्यम",
+"low":"कम",
+"saveDemand":"आवश्यकता सहेजें",
+"demandAddedSuccess":"आवश्यकता सफलतापूर्वक जोड़ी गई",
+"demandSaveFailed":"आवश्यकता सहेजने में विफल",
+"currentDemands":"वर्तमान आवश्यकताएं",
+"noDemandsAvailable":"कोई आवश्यकता उपलब्ध नहीं है।",
+"item":"वस्तु",
+"priority":"प्राथमिकता",
+"expiry":"समाप्ति तिथि",
+
+  
+  
+  
+
+  "selectDeliveryAgent": "डिलीवरी एजेंट चुनें",
+  
+  "selectDateTimeAgent": "कृपया तारीख, समय और डिलीवरी एजेंट चुनें।",
+  
+  "pickupScheduleFailed": "पिकअप शेड्यूल करने में विफल",
+  
+ 
+  
+
+  "acceptedNGO": "स्वीकृत NGO",
+
+  "trackAgent": "एजेंट को ट्रैक करें",
+
+  "donationProgress": "दान की प्रगति",
+
+
+  "liveTracking": "लाइव ट्रैकिंग",
+  "currentStatus": "वर्तमान स्थिति",
+
+  "kmAway": "किमी दूर",
+  "calculatingDistance": "दूरी की गणना हो रही है",
+
+  "is": "है",
+  "away": "दूर",
+
+  "donationCompletedSuccessfully": "दान सफलतापूर्वक पूरा हुआ",
+
+  "donationTrackingEnabled": "दान ट्रैकिंग सक्षम है",
+
+  "deleteDonation": "क्या आप इस दान को हटाना चाहते हैं?",
+  
+  "unableDeleteDonation": "दान हटाने में असमर्थ",
+  
+
+  "startDonation": "दान शुरू करें",
+  "joinNGO": "NGO के रूप में जुड़ें",
+
+  "importantFeatures": "मुख्य विशेषताएँ",
+
+  
+  "aiScannerDesc": "AI की सहायता से दान की वस्तुओं की स्वचालित पहचान करता है और सूची तैयार करता है।",
+
+  
+  "smartMatchingDesc": "दान को आवश्यकताओं और स्थान के आधार पर उपयुक्त NGO से मिलाता है।",
+
+  "pickupTracking": "पिकअप ट्रैकिंग",
+  "pickupTrackingDesc": "दान की पिकअप और डिलीवरी की स्थिति को लाइव ट्रैक करें।",
+
+  "ngoNetwork": "NGO नेटवर्क",
+  "ngoNetworkDesc": "विश्वसनीय NGO से जुड़ें और सुनिश्चित करें कि दान सही लोगों तक पहुँचे।",
+
+  "howWorks": "यह कैसे काम करता है",
+
+  "step1Title": "अपना दान दर्ज करें",
+  "step1Desc": "अपने दान की फोटो अपलोड करें या स्कैन करें। AI वस्तुओं की पहचान करके सूची तैयार करता है।",
+
+  "step2Title": "AI दान का मिलान करता है",
+  "step2Desc": "AI आपकी दान सामग्री को NGO की आवश्यकता, स्थान और प्राथमिकता के आधार पर सबसे उपयुक्त NGO से मिलाता है।",
+
+  "step3Title": "पिकअप और डिलीवरी",
+  "step3Desc": "डिलीवरी एजेंट आपके दान को एकत्र करता है और सुरक्षित रूप से चुने गए NGO तक पहुँचाता है। आप पूरी प्रक्रिया को लाइव ट्रैक कर सकते हैं।",
+
+  "ctaTitle": "आज ही बदलाव लाएँ",
+  "ctaDescription": "AI की मदद से अपनी उपयोगी वस्तुएँ दान करें और ज़रूरतमंदों की सहायता करें।",
+
+  "donateNow": "अभी दान करें",
+  
+  "newDonationAvailable": "नया दान उपलब्ध है: {{item}}। आवश्यक मात्रा: {{quantity}}। प्राथमिकता: {{priority}}।",
+
+  
+
+  "ngoDonationAccepted": "{{item}} दान सफलतापूर्वक स्वीकार किया गया।",
+
+  "packagingNotification": "कृपया अपने {{item}} को पिकअप के लिए तैयार रखें।",
+
+  "pickupScheduledMessage": "{{pickup_date}} को {{pickup_time}} बजे पिकअप निर्धारित किया गया है।",
+
+  "donationCollected": "आपका दान सफलतापूर्वक एकत्र कर लिया गया है।",
+
+  "donationDelivered": "आपका दान सफलतापूर्वक NGO तक पहुंच गया है।",
+
+  "donationCompleted": "आपकी दान प्रक्रिया सफलतापूर्वक पूरी हो गई है।",
+  
+  "read": "पढ़ा गया",
+  "markRead": "पढ़ा हुआ चिह्नित करें",
+  
+
+
+  "donationAcceptedNGO": "{{item}} के लिए दान अनुरोध स्वीकार किया गया",
+  "deliveryDashboard": "डिलीवरी डैशबोर्ड",
+"deliveryAgentLogin": "डिलीवरी एजेंट लॉगिन",
+"agent": "एजेंट",
+"back": "वापस",
+
+  "donorPortal": "दाता पोर्टल",
+  "aiDonationSystem": "AI दान प्रबंधन प्रणाली",
+  "aiDonationScanner": "AI दान स्कैनर",
+
+  "noFileChosen": "कोई फ़ाइल चयनित नहीं",
+
+  "startCamera": "कैमरा शुरू करें",
+
+  "detectDonation": "दान पहचानें",
+
+  "detectionResults": "पहचान परिणाम",
+
+  "noItemsDetected": "कोई वस्तु नहीं मिली",
+
+  "ourImpact": "हमारा प्रभाव",
+
+  "donationItemsProcessed": "प्रसंस्कृत दान वस्तुएँ",
+
+  "verifiedNGOPartners": "सत्यापित NGO साझेदार",
+
+  "aiDetectionAccuracy": "AI पहचान सटीकता",
+  
+  "unknownItem": "अज्ञात वस्तु",
+  "aiDetectionFailed": "AI पहचान विफल रही",
+  "capture": "कैप्चर करें",
+  "stop": "रोकें",
+  
+  "detecting": "पहचान की जा रही है...",
+
+  "capturedImage": "कैप्चर की गई छवि",
+  
+
+  
+  "cannotDonate": "दान नहीं किया जा सकता",
+  
+  "personCannotDonate": "व्यक्ति को दान नहीं किया जा सकता",
+  
+  "ngoSelectedSuccessfully": "🎉 NGO सफलतापूर्वक चुना गया!",
+  
+  
+  "cannotDonateItem": "{{item}} को दान नहीं किया जा सकता",
+  
+"pleaseLoginAgain": "कृपया फिर से लॉगिन करें।",
+
+"selectNGOMessage": "कृपया एक NGO चुनें।",
+"donationFailed": "दान जमा करना विफल रहा।",
+
+"ngoSelectionFailed": "NGO चयन विफल रहा।",
+"saving": "सहेजा जा रहा है...",
+
+"noInstructionsAvailable": "कोई निर्देश उपलब्ध नहीं हैं।",
+"noNGONeedsItem": "फिलहाल किसी NGO को इस वस्तु की आवश्यकता नहीं है।",
+
+"locationUnavailable": "स्थान उपलब्ध नहीं है",
+"selected": "चयनित",
+"donateToThisNGO": "इस NGO को दान दें",
+"whyRecommended": "यह क्यों अनुशंसित है?",
+
+"fair": "सामान्य",
+"poor": "खराब",
+
+"expiryDate": "समाप्ति तिथि",
+
+"incomingDonations": "आने वाले दान",
+
+"accept": "स्वीकार करें",
+"pickup": "पिकअप",
+"packaging": "पैकेजिंग",
+"aiMatch": "AI मिलान",
+"pickupDetails": "पिकअप विवरण",
+
+"donorDetails": "दाता विवरण",
+
+"collect": "एकत्र करें",
+"deliver": "वितरित करें",
+"acknowledge": "स्वीकृत करें",
+"choosePortal": "अपना पोर्टल चुनें",
+
+
+"donorPortalDesc": "ज़रूरतमंद लोगों को वस्तुएँ दान करें।",
+
+"ngoPortal": "एनजीओ",
+"ngoPortalDesc": "ज़रूरतों का प्रबंधन करें और दान प्राप्त करें।",
+
+
+"deliveryAgentDesc": "दान एकत्र करें और पहुँचाएँ।",
+
+
+"adminPortalDesc": "पूरे सिस्टम का प्रबंधन करें।",
+
+  "exactItemMatch": "सटीक वस्तु मिलान",
+  "strongSemanticSimilarity": "मजबूत अर्थ समानता ({{score}}%)",
+  "partialQuantityAvailable": "आंशिक मात्रा उपलब्ध है",
+  "highPriorityNGO": "उच्च प्राथमिकता NGO",
+  "nearbyNGO": "निकटतम NGO ({{distance}} किमी)",
+  
+  "matchedNGOs": "मिलान किए गए NGO",
+  
+  "reasons": "कारण",
+  "markCollected": "एकत्रित के रूप में चिह्नित करें",
+  
+
+  "assignedDonations": "सौंपे गए दान",
+
+  "ngoDetails": "NGO विवरण",
+  "phoneNumber": "फोन नंबर",
+  "donorDistance": "दाता की दूरी",
+  "ngoDistance": "NGO की दूरी",
+  "navigateDonor": "दाता के स्थान पर जाएं",
+  "navigateNGO": "NGO के स्थान पर जाएं",
+  "collectDonation": "दान एकत्र करें",
+  "deliverDonation": "दान पहुंचाएं",
+ 
+  "waitingAcknowledgement": "स्वीकृति की प्रतीक्षा",
+  "agentAvailable": "एजेंट उपलब्ध है",
+  
+  
+  "confirmDeleteDonation": "क्या आप इस दान को हटाना चाहते हैं?"
+ 
+}
+
+  
+ 
+
+  
+
+
+
+
+
+
+
+
+
+
+  
+

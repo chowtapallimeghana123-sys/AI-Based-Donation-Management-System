@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['bed', 'bookshelf', 'chair', 'couch', 'table']
+
+roboflow:
+  workspace: furniture-pp9ke
+  project: furniture-o6003
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/furniture-pp9ke/furniture-o6003/dataset/2
